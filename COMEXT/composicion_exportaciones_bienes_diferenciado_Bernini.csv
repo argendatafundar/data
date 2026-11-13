@@ -1,453 +1,453 @@
-geocodigoFundar,geonombreFundar,year,country_name_abbreviation,microd,microd_name,export_value_pc
-AFG,Afganistán,2020,Afghanistan,2,No diferenciado,84.351181764883
-AFG,Afganistán,2020,Afghanistan,1,Diferenciado,15.6488182351171
-BHS,Bahamas,2020,Bahamas,1,Diferenciado,51.5991143412592
-BHS,Bahamas,2020,Bahamas,2,No diferenciado,48.4008856587408
-CYM,Islas Caimán,2020,Cayman Isds,1,Diferenciado,97.0846671127484
-CYM,Islas Caimán,2020,Cayman Isds,2,No diferenciado,2.91533288725163
-CHN,China,2020,China,2,No diferenciado,11.7395637467287
-CHN,China,2020,China,1,Diferenciado,88.2604362532713
-FLK,Islas Malvinas,2020,Falkland Isds (Malvinas),1,Diferenciado,33.4835898940297
-FLK,Islas Malvinas,2020,Falkland Isds (Malvinas),2,No diferenciado,66.5164101059703
-GUY,Guyana,2020,Guyana,1,Diferenciado,4.65163696324209
-GUY,Guyana,2020,Guyana,2,No diferenciado,95.3483630367579
-PRK,Corea del Norte,2020,Dem. People's Rep. of Korea,1,Diferenciado,62.2675848194068
-PRK,Corea del Norte,2020,Dem. People's Rep. of Korea,2,No diferenciado,37.7324151805932
-LBR,Liberia,2020,Liberia,1,Diferenciado,17.4644126287506
-LBR,Liberia,2020,Liberia,2,No diferenciado,82.5355873712494
-MDA,Moldavia,2020,Rep. of Moldova,2,No diferenciado,36.4006739477289
-MDA,Moldavia,2020,Rep. of Moldova,1,Diferenciado,63.5993260522711
-NLD,Países Bajos,2020,Netherlands,1,Diferenciado,66.5433636547911
-NLD,Países Bajos,2020,Netherlands,2,No diferenciado,33.4566363452089
-FSM,Micronesia,2020,FS Micronesia,2,No diferenciado,97.6015671237785
-FSM,Micronesia,2020,FS Micronesia,1,Diferenciado,2.39843287622153
-AUT,Austria,2020,Austria,2,No diferenciado,26.3265557691304
-AUT,Austria,2020,Austria,1,Diferenciado,73.6734442308695
-BOL,Bolivia,2020,Bolivia (Plurinational State of),1,Diferenciado,7.04557595663616
-BOL,Bolivia,2020,Bolivia (Plurinational State of),2,No diferenciado,92.9544240433638
-ECU,Ecuador,2020,Ecuador,2,No diferenciado,94.1766920224568
-ECU,Ecuador,2020,Ecuador,1,Diferenciado,5.82330797754314
-SLV,El Salvador,2020,El Salvador,1,Diferenciado,75.4301430501652
-SLV,El Salvador,2020,El Salvador,2,No diferenciado,24.5698569498348
-KIR,Kiribati,2020,Kiribati,2,No diferenciado,97.3126058148627
-KIR,Kiribati,2020,Kiribati,1,Diferenciado,2.68739418513731
-LTU,Lituania,2020,Lithuania,1,Diferenciado,65.4176475409581
-LTU,Lituania,2020,Lithuania,2,No diferenciado,34.5823524590419
-VUT,Vanuatu,2020,Vanuatu,2,No diferenciado,78.5233675683425
-VUT,Vanuatu,2020,Vanuatu,1,Diferenciado,21.4766324316575
-POL,Polonia,2020,Poland,1,Diferenciado,79.2394224691431
-POL,Polonia,2020,Poland,2,No diferenciado,20.7605775308569
-SMR,San Marino,2020,San Marino,2,No diferenciado,21.6411127862502
-SMR,San Marino,2020,San Marino,1,Diferenciado,78.3588872137498
-ESP,España,2020,Spain,2,No diferenciado,30.9505404272035
-ESP,España,2020,Spain,1,Diferenciado,69.0494595727965
-CHE,Suiza,2020,Switzerland,2,No diferenciado,34.7210880098165
-CHE,Suiza,2020,Switzerland,1,Diferenciado,65.2789119901835
-SYR,Siria,2020,Syria,1,Diferenciado,27.9847573296174
-SYR,Siria,2020,Syria,2,No diferenciado,72.0152426703826
-TKM,Turkmenistán,2020,Turkmenistan,2,No diferenciado,99.0086372998463
-TKM,Turkmenistán,2020,Turkmenistan,1,Diferenciado,0.991362700153654
-AUS,Australia,2020,Australia,1,Diferenciado,13.6183019396739
-AUS,Australia,2020,Australia,2,No diferenciado,86.3816980603261
-BHR,Bahrein,2020,Bahrain,1,Diferenciado,32.5503948682996
-BHR,Bahrein,2020,Bahrain,2,No diferenciado,67.4496051317005
-MMR,Myanmar,2020,Myanmar,2,No diferenciado,54.2602113676464
-MMR,Myanmar,2020,Myanmar,1,Diferenciado,45.7397886323536
-KHM,Camboya,2020,Cambodia,1,Diferenciado,69.3608928057002
-KHM,Camboya,2020,Cambodia,2,No diferenciado,30.6391071942998
-CMR,Camerún,2020,Cameroon,2,No diferenciado,94.4525941012263
-CMR,Camerún,2020,Cameroon,1,Diferenciado,5.54740589877371
-CPV,Cabo Verde,2020,Cabo Verde,2,No diferenciado,69.7633117619459
-CPV,Cabo Verde,2020,Cabo Verde,1,Diferenciado,30.2366882380541
-CCK,Islas Cocos,2020,Cocos Isds,2,No diferenciado,14.6965920892318
-CCK,Islas Cocos,2020,Cocos Isds,1,Diferenciado,85.3034079107682
-COD,Rep. Dem. Congo,2020,Dem. Rep. of the Congo,2,No diferenciado,99.3721394108577
-COD,Rep. Dem. Congo,2020,Dem. Rep. of the Congo,1,Diferenciado,0.627860589142344
-DOM,Rep. Dominicana,2020,Dominican Rep.,1,Diferenciado,60.2303478931462
-DOM,Rep. Dominicana,2020,Dominican Rep.,2,No diferenciado,39.7696521068538
-EST,Estonia,2020,Estonia,1,Diferenciado,69.0576660105093
-EST,Estonia,2020,Estonia,2,No diferenciado,30.9423339894907
-DJI,Djibouti,2020,Djibouti,1,Diferenciado,20.4947289575724
-DJI,Djibouti,2020,Djibouti,2,No diferenciado,79.5052710424276
-ISL,Islandia,2020,Iceland,1,Diferenciado,12.1529476765741
-ISL,Islandia,2020,Iceland,2,No diferenciado,87.8470523234258
-KGZ,Kirguistán,2020,Kyrgyzstan,2,No diferenciado,85.7379613420215
-KGZ,Kirguistán,2020,Kyrgyzstan,1,Diferenciado,14.2620386579785
-LSO,Lesotho,2020,Lesotho,2,No diferenciado,47.9474695327001
-LSO,Lesotho,2020,Lesotho,1,Diferenciado,52.0525304672999
-MDV,Maldivas,2020,Maldives,1,Diferenciado,10.2595142272098
-MDV,Maldivas,2020,Maldives,2,No diferenciado,89.7404857727902
-MLT,Malta,2020,Malta,1,Diferenciado,85.6732653269795
-MLT,Malta,2020,Malta,2,No diferenciado,14.3267346730205
-MAR,Marruecos,2020,Morocco,1,Diferenciado,61.9042709370186
-MAR,Marruecos,2020,Morocco,2,No diferenciado,38.0957290629814
-MOZ,Mozambique,2020,Mozambique,2,No diferenciado,95.091946521443
-MOZ,Mozambique,2020,Mozambique,1,Diferenciado,4.90805347855696
-CUW,Curazao,2020,Curaçao,1,Diferenciado,54.5574487467165
-CUW,Curazao,2020,Curaçao,2,No diferenciado,45.4425512532836
-RUS,Rusia,2020,Russian Federation,1,Diferenciado,13.4542229068727
-RUS,Rusia,2020,Russian Federation,2,No diferenciado,86.5457770931273
-BLM,San Barthélemy,2020,Saint Barthélemy,2,No diferenciado,93.9835545288957
-BLM,San Barthélemy,2020,Saint Barthélemy,1,Diferenciado,6.01644547110431
-TUN,Túnez,2020,Tunisia,1,Diferenciado,76.3720819664298
-TUN,Túnez,2020,Tunisia,2,No diferenciado,23.6279180335702
-BEL,Bélgica,2020,Belgium,1,Diferenciado,61.4581913242439
-BEL,Bélgica,2020,Belgium,2,No diferenciado,38.5418086757562
-BTN,Bhután,2020,Bhutan,2,No diferenciado,96.3903708525553
-BTN,Bhután,2020,Bhutan,1,Diferenciado,3.60962914744465
-BIH,Bosnia y Herzegovina,2020,Bosnia Herzegovina,2,No diferenciado,32.5623648907435
-BIH,Bosnia y Herzegovina,2020,Bosnia Herzegovina,1,Diferenciado,67.4376351092565
-CXR,Isla Christmas,2020,Christmas Isds,2,No diferenciado,73.888919365889
-CXR,Isla Christmas,2020,Christmas Isds,1,Diferenciado,26.111080634111
-BEN,Benin,2020,Benin,2,No diferenciado,95.6073369629675
-BEN,Benin,2020,Benin,1,Diferenciado,4.39266303703252
-DNK,Dinamarca,2020,Denmark,1,Diferenciado,74.6554275004625
-DNK,Dinamarca,2020,Denmark,2,No diferenciado,25.3445724995375
-KOR,Corea del Sur,2020,Rep. of Korea,1,Diferenciado,80.0932930385967
-KOR,Corea del Sur,2020,Rep. of Korea,2,No diferenciado,19.9067069614033
-NCL,Nueva Caledonia,2020,New Caledonia,2,No diferenciado,98.9186231190598
-NCL,Nueva Caledonia,2020,New Caledonia,1,Diferenciado,1.08137688094019
-NIC,Nicaragua,2020,Nicaragua,2,No diferenciado,44.1522085301528
-NIC,Nicaragua,2020,Nicaragua,1,Diferenciado,55.8477914698472
-NIU,Niue,2020,Niue,1,Diferenciado,99.5092785248751
-NIU,Niue,2020,Niue,2,No diferenciado,0.490721475124854
-SDN,Sudán,2020,Sudan,1,Diferenciado,0.604018416839366
-SDN,Sudán,2020,Sudan,2,No diferenciado,99.3959815831606
-SWZ,Eswatini,2020,Eswatini,2,No diferenciado,76.8562533621543
-SWZ,Eswatini,2020,Eswatini,1,Diferenciado,23.1437466378457
-ZMB,Zambia,2020,Zambia,1,Diferenciado,3.88579415806987
-ZMB,Zambia,2020,Zambia,2,No diferenciado,96.1142058419301
-COG,Congo,2020,Congo,2,No diferenciado,89.1373991298868
-COG,Congo,2020,Congo,1,Diferenciado,10.8626008701132
-COK,Islas Cook,2020,Cook Isds,2,No diferenciado,72.2743704841937
-COK,Islas Cook,2020,Cook Isds,1,Diferenciado,27.7256295158063
-GRL,Groenlandia,2020,Greenland,2,No diferenciado,96.0442028880131
-GRL,Groenlandia,2020,Greenland,1,Diferenciado,3.95579711198689
-IRQ,Iraq,2020,Iraq,1,Diferenciado,0.257292524753287
-IRQ,Iraq,2020,Iraq,2,No diferenciado,99.7427074752467
-KAZ,Kazajstán,2020,Kazakhstan,2,No diferenciado,94.8415894796248
-KAZ,Kazajstán,2020,Kazakhstan,1,Diferenciado,5.15841052037521
-MNP,Islas Marianas,2020,N. Mariana Isds,2,No diferenciado,18.110058807183
-MNP,Islas Marianas,2020,N. Mariana Isds,1,Diferenciado,81.889941192817
-PNG,Papúa Nueva Guinea,2020,Papua New Guinea,2,No diferenciado,98.6576379168086
-PNG,Papúa Nueva Guinea,2020,Papua New Guinea,1,Diferenciado,1.34236208319141
-ROU,Rumania,2020,Romania,2,No diferenciado,21.2199730748077
-ROU,Rumania,2020,Romania,1,Diferenciado,78.7800269251923
-SAU,Arabia Saudita,2020,Saudi Arabia,2,No diferenciado,91.3530633307767
-SAU,Arabia Saudita,2020,Saudi Arabia,1,Diferenciado,8.64693666922328
-TKL,Tokelau,2020,Tokelau,2,No diferenciado,74.433888935024
-TKL,Tokelau,2020,Tokelau,1,Diferenciado,25.566111064976
-TTO,Trinidad y Tobago,2020,Trinidad and Tobago,1,Diferenciado,12.6772931577986
-TTO,Trinidad y Tobago,2020,Trinidad and Tobago,2,No diferenciado,87.3227068422014
-MKD,Macedonia del Norte,2020,North Macedonia,1,Diferenciado,76.0936963652708
-MKD,Macedonia del Norte,2020,North Macedonia,2,No diferenciado,23.9063036347292
-ALB,Albania,2020,Albania,2,No diferenciado,38.2868803907309
-ALB,Albania,2020,Albania,1,Diferenciado,61.7131196092691
-DZA,Argelia,2020,Algeria,1,Diferenciado,1.21451100330339
-DZA,Argelia,2020,Algeria,2,No diferenciado,98.7854889966966
-CHL,Chile,2020,Chile,1,Diferenciado,17.0649049373464
-CHL,Chile,2020,Chile,2,No diferenciado,82.9350950626536
-PYF,Polinesia Francesa,2020,French Polynesia,1,Diferenciado,36.1918145837772
-PYF,Polinesia Francesa,2020,French Polynesia,2,No diferenciado,63.8081854162228
-HUN,Hungría,2020,Hungary,1,Diferenciado,83.889693832609
-HUN,Hungría,2020,Hungary,2,No diferenciado,16.110306167391
-ITA,Italia,2020,Italy,2,No diferenciado,20.7723392471969
-ITA,Italia,2020,Italy,1,Diferenciado,79.2276607528032
-LUX,Luxemburgo,2020,Luxembourg,1,Diferenciado,58.2856001406934
-LUX,Luxemburgo,2020,Luxembourg,2,No diferenciado,41.7143998593066
-NRU,Nauru,2020,Nauru,2,No diferenciado,92.5144987893908
-NRU,Nauru,2020,Nauru,1,Diferenciado,7.48550121060917
-ABW,Aruba,2020,Aruba,2,No diferenciado,58.3245640450195
-ABW,Aruba,2020,Aruba,1,Diferenciado,41.6754359549805
-NER,Níger,2020,Niger,1,Diferenciado,3.51427499609635
-NER,Níger,2020,Niger,2,No diferenciado,96.4857250039037
-NOR,Noruega,2020,Norway,2,No diferenciado,81.9879786903116
-NOR,Noruega,2020,Norway,1,Diferenciado,18.0120213096884
-PER,Perú,2020,Peru,2,No diferenciado,84.3245182564511
-PER,Perú,2020,Peru,1,Diferenciado,15.6754817435489
-VEN,Venezuela,2020,Venezuela,1,Diferenciado,3.59530201184196
-VEN,Venezuela,2020,Venezuela,2,No diferenciado,96.404697988158
-AZE,Azerbaiyán,2020,Azerbaijan,1,Diferenciado,3.59951147281864
-AZE,Azerbaiyán,2020,Azerbaijan,2,No diferenciado,96.4004885271814
-BGD,Bangladesh,2020,Bangladesh,1,Diferenciado,95.1719898071916
-BGD,Bangladesh,2020,Bangladesh,2,No diferenciado,4.82801019280837
-CUB,Cuba,2020,Cuba,1,Diferenciado,37.892787185203
-CUB,Cuba,2020,Cuba,2,No diferenciado,62.107212814797
-GEO,Georgia,2020,Georgia,2,No diferenciado,58.7257734810716
-GEO,Georgia,2020,Georgia,1,Diferenciado,41.2742265189284
-GTM,Guatemala,2020,Guatemala,2,No diferenciado,61.4296342020441
-GTM,Guatemala,2020,Guatemala,1,Diferenciado,38.5703657979559
-MUS,Mauricio,2020,Mauritius,2,No diferenciado,53.9565100113909
-MUS,Mauricio,2020,Mauritius,1,Diferenciado,46.0434899886091
-PRY,Paraguay,2020,Paraguay,2,No diferenciado,77.0147781802065
-PRY,Paraguay,2020,Paraguay,1,Diferenciado,22.9852218197935
-PHL,Filipinas,2020,Philippines,2,No diferenciado,20.2333888087459
-PHL,Filipinas,2020,Philippines,1,Diferenciado,79.7666111912541
-PRT,Portugal,2020,Portugal,1,Diferenciado,75.8105545679253
-PRT,Portugal,2020,Portugal,2,No diferenciado,24.1894454320747
-SWE,Suecia,2020,Sweden,1,Diferenciado,69.0560300837389
-SWE,Suecia,2020,Sweden,2,No diferenciado,30.943969916261
-ARE,Emiratos Árabes Unidos,2020,United Arab Emirates,2,No diferenciado,61.2990109921923
-ARE,Emiratos Árabes Unidos,2020,United Arab Emirates,1,Diferenciado,38.7009890078077
-WLF,Wallis y Futuna,2020,Wallis and Futuna Isds,2,No diferenciado,1.69569970412443
-WLF,Wallis y Futuna,2020,Wallis and Futuna Isds,1,Diferenciado,98.3043002958756
-WSM,Samoa,2020,Samoa,2,No diferenciado,24.0490497049128
-WSM,Samoa,2020,Samoa,1,Diferenciado,75.9509502950872
-ARM,Armenia,2020,Armenia,2,No diferenciado,69.2267776119456
-ARM,Armenia,2020,Armenia,1,Diferenciado,30.7732223880544
-CAN,Canadá,2020,Canada,1,Diferenciado,44.409723167486
-CAN,Canadá,2020,Canada,2,No diferenciado,55.590276832514
-CZE,Chequia,2020,Czechia,1,Diferenciado,86.6194382556024
-CZE,Chequia,2020,Czechia,2,No diferenciado,13.3805617443976
-GNQ,Guinea Ecuatorial,2020,Equatorial Guinea,2,No diferenciado,99.4738937149642
-GNQ,Guinea Ecuatorial,2020,Equatorial Guinea,1,Diferenciado,0.526106285035793
-DEU,Alemania,2020,Germany,2,No diferenciado,19.2466928182818
-DEU,Alemania,2020,Germany,1,Diferenciado,80.7533071817182
-MAC,Macao,2020,"China, Macao SAR",1,Diferenciado,90.8534146178726
-MAC,Macao,2020,"China, Macao SAR",2,No diferenciado,9.14658538212737
-SHN,Santa Elena,2020,Saint Helena,1,Diferenciado,21.5044378105291
-SHN,Santa Elena,2020,Saint Helena,2,No diferenciado,78.4955621894709
-SPM,San Pedro y Miquelón,2020,Saint Pierre and Miquelon,2,No diferenciado,85.135150904449
-SPM,San Pedro y Miquelón,2020,Saint Pierre and Miquelon,1,Diferenciado,14.864849095551
-SRB,Serbia,2020,Serbia,2,No diferenciado,34.7129489467758
-SRB,Serbia,2020,Serbia,1,Diferenciado,65.2870510532241
-SLE,Sierra Leona,2020,Sierra Leone,2,No diferenciado,93.0968574346918
-SLE,Sierra Leona,2020,Sierra Leone,1,Diferenciado,6.90314256530817
-ASM,Samoa Americana,2020,American Samoa,2,No diferenciado,74.0415584344179
-ASM,Samoa Americana,2020,American Samoa,1,Diferenciado,25.9584415655821
-ATG,Antigua y Barbuda,2020,Antigua and Barbuda,1,Diferenciado,88.8917008349325
-ATG,Antigua y Barbuda,2020,Antigua and Barbuda,2,No diferenciado,11.1082991650675
-BRB,Barbados,2020,Barbados,2,No diferenciado,26.3859235020309
-BRB,Barbados,2020,Barbados,1,Diferenciado,73.6140764979691
-BMU,Bermuda,2020,Bermuda,1,Diferenciado,94.3930222192374
-BMU,Bermuda,2020,Bermuda,2,No diferenciado,5.60697778076261
-BLZ,Belice,2020,Belize,1,Diferenciado,34.3718574260613
-BLZ,Belice,2020,Belize,2,No diferenciado,65.6281425739387
-IOT,Territorio Británico del Océano Índico,2020,Br. Indian Ocean Terr.,2,No diferenciado,83.9451656911161
-IOT,Territorio Británico del Océano Índico,2020,Br. Indian Ocean Terr.,1,Diferenciado,16.0548343088839
-ETH,Etiopía,2020,Ethiopia,2,No diferenciado,72.429953731617
-ETH,Etiopía,2020,Ethiopia,1,Diferenciado,27.5700462683829
-ERI,Eritrea,2020,Eritrea,2,No diferenciado,99.288359005593
-ERI,Eritrea,2020,Eritrea,1,Diferenciado,0.711640994406987
-FRA,Francia,2020,France,1,Diferenciado,77.294138455405
-FRA,Francia,2020,France,2,No diferenciado,22.705861544595
-GRD,Granada,2020,Grenada,1,Diferenciado,23.632507245576
-GRD,Granada,2020,Grenada,2,No diferenciado,76.367492754424
-GUM,Guam,2020,Guam,2,No diferenciado,19.6241310260415
-GUM,Guam,2020,Guam,1,Diferenciado,80.3758689739584
-HND,Honduras,2020,Honduras,1,Diferenciado,56.3363598352547
-HND,Honduras,2020,Honduras,2,No diferenciado,43.6636401647453
-IRN,Irán,2020,Iran,2,No diferenciado,82.7037109176229
-IRN,Irán,2020,Iran,1,Diferenciado,17.2962890823771
-ISR,Israel,2020,Israel,1,Diferenciado,65.6541861160338
-ISR,Israel,2020,Israel,2,No diferenciado,34.3458138839662
-JAM,Jamaica,2020,Jamaica,1,Diferenciado,27.9739673352893
-JAM,Jamaica,2020,Jamaica,2,No diferenciado,72.0260326647107
-KWT,Kuwait,2020,Kuwait,1,Diferenciado,8.388846154781
-KWT,Kuwait,2020,Kuwait,2,No diferenciado,91.611153845219
-LBN,Líbano,2020,Lebanon,2,No diferenciado,56.9156480105396
-LBN,Líbano,2020,Lebanon,1,Diferenciado,43.0843519894604
-LBY,Libia,2020,Libya,2,No diferenciado,99.446608461831
-LBY,Libia,2020,Libya,1,Diferenciado,0.55339153816895
-MNG,Mongolia,2020,Mongolia,1,Diferenciado,1.52497852716527
-MNG,Mongolia,2020,Mongolia,2,No diferenciado,98.4750214728347
-SXM,San Martín (parte holandesa),2020,Saint Maarten,2,No diferenciado,28.3285197109792
-SXM,San Martín (parte holandesa),2020,Saint Maarten,1,Diferenciado,71.6714802890208
-NFK,Isla Norfolk,2020,Norfolk Isds,2,No diferenciado,64.2489442372307
-NFK,Isla Norfolk,2020,Norfolk Isds,1,Diferenciado,35.7510557627693
-LCA,Santa Lucía,2020,Saint Lucia,1,Diferenciado,69.9743311898298
-LCA,Santa Lucía,2020,Saint Lucia,2,No diferenciado,30.0256688101702
-STP,Santo Tomé y Príncipe,2020,Sao Tome and Principe,2,No diferenciado,43.5296446875499
-STP,Santo Tomé y Príncipe,2020,Sao Tome and Principe,1,Diferenciado,56.4703553124501
-TON,Tonga,2020,Tonga,1,Diferenciado,11.8507142862627
-TON,Tonga,2020,Tonga,2,No diferenciado,88.1492857137373
-BDI,Burundi,2020,Burundi,1,Diferenciado,12.0453201500028
-BDI,Burundi,2020,Burundi,2,No diferenciado,87.9546798499972
-LKA,Sri Lanka,2020,Sri Lanka,1,Diferenciado,70.9964357678039
-LKA,Sri Lanka,2020,Sri Lanka,2,No diferenciado,29.0035642321961
-FIN,Finlandia,2020,Finland,1,Diferenciado,56.0692682117912
-FIN,Finlandia,2020,Finland,2,No diferenciado,43.9307317882088
-GHA,Ghana,2020,Ghana,2,No diferenciado,97.2455149239624
-GHA,Ghana,2020,Ghana,1,Diferenciado,2.75448507603763
-KEN,Kenia,2020,Kenya,2,No diferenciado,70.2523699970365
-KEN,Kenia,2020,Kenya,1,Diferenciado,29.7476300029635
-MRT,Mauritania,2020,Mauritania,2,No diferenciado,98.7648040966679
-MRT,Mauritania,2020,Mauritania,1,Diferenciado,1.23519590333208
-OMN,Omán,2020,Oman,1,Diferenciado,19.730056089511
-OMN,Omán,2020,Oman,2,No diferenciado,80.269943910489
-NZL,Nueva Zelanda,2020,New Zealand,1,Diferenciado,41.8790449459482
-NZL,Nueva Zelanda,2020,New Zealand,2,No diferenciado,58.1209550540518
-NGA,Nigeria,2020,Nigeria,2,No diferenciado,93.3535025490055
-NGA,Nigeria,2020,Nigeria,1,Diferenciado,6.64649745099446
-GNB,Guinea-Bissau,2020,Guinea-Bissau,2,No diferenciado,99.4496897281343
-GNB,Guinea-Bissau,2020,Guinea-Bissau,1,Diferenciado,0.550310271865721
-SEN,Senegal,2020,Senegal,2,No diferenciado,80.4527183994546
-SEN,Senegal,2020,Senegal,1,Diferenciado,19.5472816005454
-SYC,Seychelles,2020,Seychelles,1,Diferenciado,46.7116070078372
-SYC,Seychelles,2020,Seychelles,2,No diferenciado,53.2883929921628
-TUR,Turquía,2020,Türkiye,2,No diferenciado,29.7351623219681
-TUR,Turquía,2020,Türkiye,1,Diferenciado,70.2648376780319
-GBR,Reino Unido,2020,United Kingdom,2,No diferenciado,29.1176656557191
-GBR,Reino Unido,2020,United Kingdom,1,Diferenciado,70.8823343442809
-SLB,Islas Salomón,2020,Solomon Isds,2,No diferenciado,99.3658257013871
-SLB,Islas Salomón,2020,Solomon Isds,1,Diferenciado,0.634174298612869
-CAF,Rep. Centroafricana,2020,Central African Rep.,1,Diferenciado,12.600484835926
-CAF,Rep. Centroafricana,2020,Central African Rep.,2,No diferenciado,87.399515164074
-COL,Colombia,2020,Colombia,2,No diferenciado,79.3989013601393
-COL,Colombia,2020,Colombia,1,Diferenciado,20.6010986398607
-ATF,Tierras Australes Francesas,2020,Fr. South Antarctic Terr.,1,Diferenciado,19.9653734474486
-ATF,Tierras Australes Francesas,2020,Fr. South Antarctic Terr.,2,No diferenciado,80.0346265525514
-GRC,Grecia,2020,Greece,1,Diferenciado,54.4054676556376
-GRC,Grecia,2020,Greece,2,No diferenciado,45.5945323443624
-IRL,Irlanda,2020,Ireland,2,No diferenciado,25.8954150765892
-IRL,Irlanda,2020,Ireland,1,Diferenciado,74.1045849234108
-LAO,Laos,2020,Lao People's Dem. Rep.,1,Diferenciado,15.262962567581
-LAO,Laos,2020,Lao People's Dem. Rep.,2,No diferenciado,84.737037432419
-MYS,Malasia,2020,Malaysia,1,Diferenciado,73.1118837159809
-MYS,Malasia,2020,Malaysia,2,No diferenciado,26.8881162840191
-MEX,México,2020,Mexico,2,No diferenciado,17.1076801007785
-MEX,México,2020,Mexico,1,Diferenciado,82.8923198992215
-NPL,Nepal,2020,Nepal,1,Diferenciado,59.4817504750854
-NPL,Nepal,2020,Nepal,2,No diferenciado,40.5182495249146
-MHL,Islas Marshall,2020,Marshall Isds,2,No diferenciado,10.5011972357619
-MHL,Islas Marshall,2020,Marshall Isds,1,Diferenciado,89.4988027642381
-SOM,Somalia,2020,Somalia,2,No diferenciado,94.6376852798656
-SOM,Somalia,2020,Somalia,1,Diferenciado,5.36231472013436
-THA,Tailandia,2020,Thailand,2,No diferenciado,31.7793820405131
-THA,Tailandia,2020,Thailand,1,Diferenciado,68.2206179594868
-TUV,Tuvalu,2020,Tuvalu,1,Diferenciado,16.7518962913635
-TUV,Tuvalu,2020,Tuvalu,2,No diferenciado,83.2481037086365
-UGA,Uganda,2020,Uganda,2,No diferenciado,92.1105394239601
-UGA,Uganda,2020,Uganda,1,Diferenciado,7.8894605760399
-BFA,Burkina Faso,2020,Burkina Faso,1,Diferenciado,0.881178764325485
-BFA,Burkina Faso,2020,Burkina Faso,2,No diferenciado,99.1188212356745
-URY,Uruguay,2020,Uruguay,1,Diferenciado,35.0114671861417
-URY,Uruguay,2020,Uruguay,2,No diferenciado,64.9885328138583
-BRA,Brasil,2020,Brazil,2,No diferenciado,76.2099941572215
-BRA,Brasil,2020,Brazil,1,Diferenciado,23.7900058427785
-COM,Comoras,2020,Comoros,1,Diferenciado,32.9365498089752
-COM,Comoras,2020,Comoros,2,No diferenciado,67.0634501910248
-DMA,Dominica,2020,Dominica,1,Diferenciado,68.0253848373016
-DMA,Dominica,2020,Dominica,2,No diferenciado,31.9746151626984
-GAB,Gabón,2020,Gabon,2,No diferenciado,73.6100951753266
-GAB,Gabón,2020,Gabon,1,Diferenciado,26.3899048246734
-GIN,Guinea,2020,Guinea,1,Diferenciado,0.131264477953044
-GIN,Guinea,2020,Guinea,2,No diferenciado,99.8687355220469
-JOR,Jordania,2020,Jordan,2,No diferenciado,48.953157552248
-JOR,Jordania,2020,Jordan,1,Diferenciado,51.046842447752
-VCT,San Vicente y las Granadinas,2020,Saint Vincent and the Grenadines,1,Diferenciado,64.0112729194397
-VCT,San Vicente y las Granadinas,2020,Saint Vincent and the Grenadines,2,No diferenciado,35.9887270805603
-IND,India,2020,India,1,Diferenciado,54.8522849903133
-IND,India,2020,India,2,No diferenciado,45.1477150096867
-SUR,Suriname,2020,Suriname,1,Diferenciado,7.53894156835988
-SUR,Suriname,2020,Suriname,2,No diferenciado,92.4610584316401
-USA,Estados Unidos,2020,USA,1,Diferenciado,66.153254019378
-USA,Estados Unidos,2020,USA,2,No diferenciado,33.846745980622
-UZB,Uzbekistán,2020,Uzbekistan,2,No diferenciado,84.65943597305
-UZB,Uzbekistán,2020,Uzbekistan,1,Diferenciado,15.34056402695
-HRV,Croacia,2020,Croatia,1,Diferenciado,66.5669673126717
-HRV,Croacia,2020,Croatia,2,No diferenciado,33.4330326873283
-FJI,Fiji,2020,Fiji,2,No diferenciado,64.775969594383
-FJI,Fiji,2020,Fiji,1,Diferenciado,35.2240304056171
-GMB,Gambia,2020,Gambia,1,Diferenciado,5.53389978905841
-GMB,Gambia,2020,Gambia,2,No diferenciado,94.4661002109416
-HTI,Haití,2020,Haiti,2,No diferenciado,10.4487117498154
-HTI,Haití,2020,Haiti,1,Diferenciado,89.5512882501846
-HKG,Hong Kong,2020,"China, Hong Kong SAR",2,No diferenciado,41.4627062509219
-HKG,Hong Kong,2020,"China, Hong Kong SAR",1,Diferenciado,58.5372937490781
-IDN,Indonesia,2020,Indonesia,2,No diferenciado,64.1700104015795
-IDN,Indonesia,2020,Indonesia,1,Diferenciado,35.8299895984205
-JPN,Japón,2020,Japan,2,No diferenciado,18.3770170711994
-JPN,Japón,2020,Japan,1,Diferenciado,81.6229829288006
-LVA,Letonia,2020,Latvia,1,Diferenciado,58.0231018128618
-LVA,Letonia,2020,Latvia,2,No diferenciado,41.9768981871382
-MDG,Madagascar,2020,Madagascar,2,No diferenciado,70.1593322894989
-MDG,Madagascar,2020,Madagascar,1,Diferenciado,29.8406677105011
-MWI,Malawi,2020,Malawi,2,No diferenciado,95.2421726812324
-MWI,Malawi,2020,Malawi,1,Diferenciado,4.75782731876759
-TWN,Taiwán,2020,"Other Asia, nes",1,Diferenciado,85.9338569735942
-TWN,Taiwán,2020,"Other Asia, nes",2,No diferenciado,14.0661430264058
-MSR,Montserrat,2020,Montserrat,2,No diferenciado,50.3185931831471
-MSR,Montserrat,2020,Montserrat,1,Diferenciado,49.6814068168529
-PLW,Palau,2020,Palau,1,Diferenciado,94.5040907987931
-PLW,Palau,2020,Palau,2,No diferenciado,5.49590920120687
-PCN,Pitcairn,2020,Pitcairn,2,No diferenciado,30.4733632437335
-PCN,Pitcairn,2020,Pitcairn,1,Diferenciado,69.5266367562665
-RWA,Ruanda,2020,Rwanda,1,Diferenciado,11.1627755242483
-RWA,Ruanda,2020,Rwanda,2,No diferenciado,88.8372244757517
-ZWE,Zimbabwe,2020,Zimbabwe,2,No diferenciado,92.4313090895749
-ZWE,Zimbabwe,2020,Zimbabwe,1,Diferenciado,7.56869091042513
-YEM,Yemen,2020,Yemen,2,No diferenciado,86.7503770124501
-YEM,Yemen,2020,Yemen,1,Diferenciado,13.2496229875499
-AGO,Angola,2020,Angola,1,Diferenciado,4.39118406193617
-AGO,Angola,2020,Angola,2,No diferenciado,95.6088159380638
-BRN,Brunei,2020,Brunei Darussalam,1,Diferenciado,1.96470820204483
-BRN,Brunei,2020,Brunei Darussalam,2,No diferenciado,98.0352917979552
-BGR,Bulgaria,2020,Bulgaria,1,Diferenciado,55.4043604353457
-BGR,Bulgaria,2020,Bulgaria,2,No diferenciado,44.5956395646543
-TCD,Chad,2020,Chad,1,Diferenciado,0.593912266666704
-TCD,Chad,2020,Chad,2,No diferenciado,99.4060877333333
-PSE,Palestina,2020,State of Palestine,2,No diferenciado,38.3927343408162
-PSE,Palestina,2020,State of Palestine,1,Diferenciado,61.6072656591838
-GIB,Gibraltar,2020,Gibraltar,1,Diferenciado,77.9927510404788
-GIB,Gibraltar,2020,Gibraltar,2,No diferenciado,22.0072489595212
-MNE,Montenegro,2020,Montenegro,2,No diferenciado,58.6002388122068
-MNE,Montenegro,2020,Montenegro,1,Diferenciado,41.3997611877932
-QAT,Qatar,2020,Qatar,2,No diferenciado,93.1482850235975
-QAT,Qatar,2020,Qatar,1,Diferenciado,6.85171497640247
-AIA,Anguila,2020,Anguilla,1,Diferenciado,91.6387579362756
-AIA,Anguila,2020,Anguilla,2,No diferenciado,8.36124206372436
-SGP,Singapur,2020,Singapore,1,Diferenciado,75.8211851817409
-SGP,Singapur,2020,Singapore,2,No diferenciado,24.1788148182591
-SSD,Sudán del Sur,2020,South Sudan,1,Diferenciado,0.199691482618849
-SSD,Sudán del Sur,2020,South Sudan,2,No diferenciado,99.8003085173811
-TGO,Togo,2020,Togo,1,Diferenciado,25.1950401203171
-TGO,Togo,2020,Togo,2,No diferenciado,74.8049598796829
-AND,Andorra,2020,Andorra,1,Diferenciado,85.0008250449326
-AND,Andorra,2020,Andorra,2,No diferenciado,14.9991749550674
-BWA,Botswana,2020,Botswana,2,No diferenciado,94.6367558541966
-BWA,Botswana,2020,Botswana,1,Diferenciado,5.36324414580341
-CRI,Costa Rica,2020,Costa Rica,2,No diferenciado,39.3920022000152
-CRI,Costa Rica,2020,Costa Rica,1,Diferenciado,60.6079977999847
-CYP,Chipre,2020,Cyprus,1,Diferenciado,74.5618196786059
-CYP,Chipre,2020,Cyprus,2,No diferenciado,25.4381803213941
-CIV,Costa de Marfil,2020,Côte d'Ivoire,2,No diferenciado,91.2667409703396
-CIV,Costa de Marfil,2020,Côte d'Ivoire,1,Diferenciado,8.73325902966045
-MLI,Malí,2020,Mali,1,Diferenciado,0.521456648439323
-MLI,Malí,2020,Mali,2,No diferenciado,99.4785433515607
-NAM,Namibia,2020,Namibia,1,Diferenciado,10.1770795280114
-NAM,Namibia,2020,Namibia,2,No diferenciado,89.8229204719886
-BES,Bonaire,2020,Bonaire,2,No diferenciado,67.9052533395926
-BES,Bonaire,2020,Bonaire,1,Diferenciado,32.0947466604074
-PAK,Pakistán,2020,Pakistan,2,No diferenciado,39.5710242733018
-PAK,Pakistán,2020,Pakistan,1,Diferenciado,60.4289757266982
-TLS,Timor-Leste,2020,Timor-Leste,2,No diferenciado,98.7063019540535
-TLS,Timor-Leste,2020,Timor-Leste,1,Diferenciado,1.2936980459465
-SVK,Eslovaquia,2020,Slovakia,2,No diferenciado,13.6477684124672
-SVK,Eslovaquia,2020,Slovakia,1,Diferenciado,86.3522315875328
-VNM,Vietnam,2020,Viet Nam,1,Diferenciado,82.5910580383849
-VNM,Vietnam,2020,Viet Nam,2,No diferenciado,17.4089419616151
-SVN,Eslovenia,2020,Slovenia,1,Diferenciado,78.8464737239004
-SVN,Eslovenia,2020,Slovenia,2,No diferenciado,21.1535262760996
-ZAF,Sudáfrica,2020,South Africa,1,Diferenciado,30.5998279403294
-ZAF,Sudáfrica,2020,South Africa,2,No diferenciado,69.4001720596707
-TJK,Tayikistán,2020,Tajikistan,1,Diferenciado,3.75981902695122
-TJK,Tayikistán,2020,Tajikistan,2,No diferenciado,96.2401809730488
-TCA,Islas Turcas y Caicos,2020,Turks and Caicos Isds,2,No diferenciado,57.0231715640668
-TCA,Islas Turcas y Caicos,2020,Turks and Caicos Isds,1,Diferenciado,42.9768284359332
-TZA,Tanzanía,2020,United Rep. of Tanzania,2,No diferenciado,93.5937323523972
-TZA,Tanzanía,2020,United Rep. of Tanzania,1,Diferenciado,6.40626764760279
-ARG,Argentina,2020,Argentina,2,No diferenciado,75.0305861264266
-ARG,Argentina,2020,Argentina,1,Diferenciado,24.9694138735734
-VGB,Islas Vírgenes Británicas,2020,Br. Virgin Isds,2,No diferenciado,1.94652152700976
-VGB,Islas Vírgenes Británicas,2020,Br. Virgin Isds,1,Diferenciado,98.0534784729902
-BLR,Belarús,2020,Belarus,2,No diferenciado,46.9451099321831
-BLR,Belarús,2020,Belarus,1,Diferenciado,53.0548900678169
-PAN,Panamá,2020,Panama,1,Diferenciado,63.1742316453116
-PAN,Panamá,2020,Panama,2,No diferenciado,36.8257683546884
-KNA,Saint Kitts y Nevis,2020,Saint Kitts and Nevis,1,Diferenciado,92.7764687318728
-KNA,Saint Kitts y Nevis,2020,Saint Kitts and Nevis,2,No diferenciado,7.22353126812723
-UKR,Ucrania,2020,Ukraine,1,Diferenciado,25.1635186986984
-UKR,Ucrania,2020,Ukraine,2,No diferenciado,74.8364813013016
-EGY,Egipto,2020,Egypt,2,No diferenciado,61.2650558598493
-EGY,Egipto,2020,Egypt,1,Diferenciado,38.7349441401507
+"geocodigoFundar","geonombreFundar","anio","country_name_abbreviation","microd","microd_name","export_value_pc"
+"ABW","Aruba","2024","Aruba","1","Diferenciado","84.22072"
+"ABW","Aruba","2024","Aruba","2","No diferenciado","15.77928"
+"AFG","Afganistán","2024","Afghanistan","1","Diferenciado","18.02677"
+"AFG","Afganistán","2024","Afghanistan","2","No diferenciado","81.97323"
+"AGO","Angola","2024","Angola","1","Diferenciado","7.65603"
+"AGO","Angola","2024","Angola","2","No diferenciado","92.34397"
+"AIA","Anguila","2024","Anguilla","1","Diferenciado","89.11370"
+"AIA","Anguila","2024","Anguilla","2","No diferenciado","10.88630"
+"ALB","Albania","2024","Albania","1","Diferenciado","62.15592"
+"ALB","Albania","2024","Albania","2","No diferenciado","37.84408"
+"AND","Andorra","2024","Andorra","1","Diferenciado","91.67515"
+"AND","Andorra","2024","Andorra","2","No diferenciado","8.32485"
+"ARE","Emiratos Árabes Unidos","2024","United Arab Emirates","1","Diferenciado","9.80907"
+"ARE","Emiratos Árabes Unidos","2024","United Arab Emirates","2","No diferenciado","90.19093"
+"ARG","Argentina","2024","Argentina","1","Diferenciado","27.04255"
+"ARG","Argentina","2024","Argentina","2","No diferenciado","72.95745"
+"ARM","Armenia","2024","Armenia","1","Diferenciado","31.56350"
+"ARM","Armenia","2024","Armenia","2","No diferenciado","68.43650"
+"ASM","Samoa Americana","2024","American Samoa","1","Diferenciado","24.81549"
+"ASM","Samoa Americana","2024","American Samoa","2","No diferenciado","75.18451"
+"ATF","Tierras Australes Francesas","2024","Fr. South Antarctic Terr.","1","Diferenciado","34.08690"
+"ATF","Tierras Australes Francesas","2024","Fr. South Antarctic Terr.","2","No diferenciado","65.91310"
+"ATG","Antigua y Barbuda","2024","Antigua and Barbuda","1","Diferenciado","61.75500"
+"ATG","Antigua y Barbuda","2024","Antigua and Barbuda","2","No diferenciado","38.24500"
+"AUS","Australia","2024","Australia","1","Diferenciado","11.20296"
+"AUS","Australia","2024","Australia","2","No diferenciado","88.79704"
+"AUT","Austria","2024","Austria","1","Diferenciado","71.26053"
+"AUT","Austria","2024","Austria","2","No diferenciado","28.73947"
+"AZE","Azerbaiyán","2024","Azerbaijan","1","Diferenciado","4.34881"
+"AZE","Azerbaiyán","2024","Azerbaijan","2","No diferenciado","95.65119"
+"BDI","Burundi","2024","Burundi","1","Diferenciado","5.45683"
+"BDI","Burundi","2024","Burundi","2","No diferenciado","94.54317"
+"BEL","Bélgica","2024","Belgium","1","Diferenciado","51.68134"
+"BEL","Bélgica","2024","Belgium","2","No diferenciado","48.31866"
+"BEN","Benin","2024","Benin","1","Diferenciado","5.21705"
+"BEN","Benin","2024","Benin","2","No diferenciado","94.78295"
+"BES","Bonaire","2024","Bonaire","1","Diferenciado","15.39947"
+"BES","Bonaire","2024","Bonaire","2","No diferenciado","84.60053"
+"BFA","Burkina Faso","2024","Burkina Faso","1","Diferenciado","1.33224"
+"BFA","Burkina Faso","2024","Burkina Faso","2","No diferenciado","98.66776"
+"BGD","Bangladesh","2024","Bangladesh","1","Diferenciado","96.17577"
+"BGD","Bangladesh","2024","Bangladesh","2","No diferenciado","3.82423"
+"BGR","Bulgaria","2024","Bulgaria","1","Diferenciado","51.45023"
+"BGR","Bulgaria","2024","Bulgaria","2","No diferenciado","48.54977"
+"BHR","Bahrein","2024","Bahrain","1","Diferenciado","22.31258"
+"BHR","Bahrein","2024","Bahrain","2","No diferenciado","77.68742"
+"BHS","Bahamas","2024","Bahamas","1","Diferenciado","22.05351"
+"BHS","Bahamas","2024","Bahamas","2","No diferenciado","77.94649"
+"BIH","Bosnia y Herzegovina","2024","Bosnia Herzegovina","1","Diferenciado","67.82742"
+"BIH","Bosnia y Herzegovina","2024","Bosnia Herzegovina","2","No diferenciado","32.17258"
+"BLM","San Barthélemy","2024","Saint BarthÃ©lemy","1","Diferenciado","69.51857"
+"BLM","San Barthélemy","2024","Saint BarthÃ©lemy","2","No diferenciado","30.48143"
+"BLR","Belarús","2024","Belarus","1","Diferenciado","37.43600"
+"BLR","Belarús","2024","Belarus","2","No diferenciado","62.56400"
+"BLZ","Belice","2024","Belize","1","Diferenciado","17.93917"
+"BLZ","Belice","2024","Belize","2","No diferenciado","82.06083"
+"BMU","Bermuda","2024","Bermuda","1","Diferenciado","98.57243"
+"BMU","Bermuda","2024","Bermuda","2","No diferenciado","1.42757"
+"BOL","Bolivia","2024","Bolivia (Plurinational State of)","1","Diferenciado","8.57544"
+"BOL","Bolivia","2024","Bolivia (Plurinational State of)","2","No diferenciado","91.42456"
+"BRA","Brasil","2024","Brazil","1","Diferenciado","22.35385"
+"BRA","Brasil","2024","Brazil","2","No diferenciado","77.64615"
+"BRB","Barbados","2024","Barbados","1","Diferenciado","66.73074"
+"BRB","Barbados","2024","Barbados","2","No diferenciado","33.26926"
+"BRN","Brunei","2024","Brunei Darussalam","1","Diferenciado","3.03529"
+"BRN","Brunei","2024","Brunei Darussalam","2","No diferenciado","96.96471"
+"BTN","Bhután","2024","Bhutan","1","Diferenciado","26.61321"
+"BTN","Bhután","2024","Bhutan","2","No diferenciado","73.38679"
+"BWA","Botswana","2024","Botswana","1","Diferenciado","7.59275"
+"BWA","Botswana","2024","Botswana","2","No diferenciado","92.40725"
+"CAF","Rep. Centroafricana","2024","Central African Rep.","1","Diferenciado","68.91244"
+"CAF","Rep. Centroafricana","2024","Central African Rep.","2","No diferenciado","31.08756"
+"CAN","Canadá","2024","Canada","1","Diferenciado","39.13327"
+"CAN","Canadá","2024","Canada","2","No diferenciado","60.86673"
+"CCK","Islas Cocos","2024","Cocos Isds","1","Diferenciado","93.80632"
+"CCK","Islas Cocos","2024","Cocos Isds","2","No diferenciado","6.19368"
+"CHE","Suiza","2024","Switzerland","1","Diferenciado","60.19271"
+"CHE","Suiza","2024","Switzerland","2","No diferenciado","39.80729"
+"CHL","Chile","2024","Chile","1","Diferenciado","15.03631"
+"CHL","Chile","2024","Chile","2","No diferenciado","84.96369"
+"CHN","China","2024","China","1","Diferenciado","84.83392"
+"CHN","China","2024","China","2","No diferenciado","15.16608"
+"CIV","Costa de Marfil","2024","CÃ´te d'Ivoire","1","Diferenciado","5.61096"
+"CIV","Costa de Marfil","2024","CÃ´te d'Ivoire","2","No diferenciado","94.38904"
+"CMR","Camerún","2024","Cameroon","1","Diferenciado","1.79767"
+"CMR","Camerún","2024","Cameroon","2","No diferenciado","98.20233"
+"COD","Rep. Dem. Congo","2024","Dem. Rep. of the Congo","1","Diferenciado","0.08777"
+"COD","Rep. Dem. Congo","2024","Dem. Rep. of the Congo","2","No diferenciado","99.91223"
+"COG","Congo","2024","Congo","1","Diferenciado","0.38964"
+"COG","Congo","2024","Congo","2","No diferenciado","99.61036"
+"COK","Islas Cook","2024","Cook Isds","1","Diferenciado","45.37041"
+"COK","Islas Cook","2024","Cook Isds","2","No diferenciado","54.62959"
+"COL","Colombia","2024","Colombia","1","Diferenciado","19.66555"
+"COL","Colombia","2024","Colombia","2","No diferenciado","80.33445"
+"COM","Comoras","2024","Comoros","1","Diferenciado","31.35559"
+"COM","Comoras","2024","Comoros","2","No diferenciado","68.64441"
+"CPV","Cabo Verde","2024","Cabo Verde","1","Diferenciado","35.75628"
+"CPV","Cabo Verde","2024","Cabo Verde","2","No diferenciado","64.24372"
+"CRI","Costa Rica","2024","Costa Rica","1","Diferenciado","71.48354"
+"CRI","Costa Rica","2024","Costa Rica","2","No diferenciado","28.51646"
+"CUB","Cuba","2024","Cuba","1","Diferenciado","57.73783"
+"CUB","Cuba","2024","Cuba","2","No diferenciado","42.26217"
+"CUW","Curazao","2024","CuraÃ§ao","1","Diferenciado","45.87276"
+"CUW","Curazao","2024","CuraÃ§ao","2","No diferenciado","54.12724"
+"CXR","Isla Christmas","2024","Christmas Isds","1","Diferenciado","55.13958"
+"CXR","Isla Christmas","2024","Christmas Isds","2","No diferenciado","44.86042"
+"CYM","Islas Caimán","2024","Cayman Isds","1","Diferenciado","93.85174"
+"CYM","Islas Caimán","2024","Cayman Isds","2","No diferenciado","6.14826"
+"CYP","Chipre","2024","Cyprus","1","Diferenciado","57.37750"
+"CYP","Chipre","2024","Cyprus","2","No diferenciado","42.62250"
+"CZE","Chequia","2024","Czechia","1","Diferenciado","86.79508"
+"CZE","Chequia","2024","Czechia","2","No diferenciado","13.20492"
+"DEU","Alemania","2024","Germany","1","Diferenciado","79.18065"
+"DEU","Alemania","2024","Germany","2","No diferenciado","20.81935"
+"DJI","Djibouti","2024","Djibouti","1","Diferenciado","10.07728"
+"DJI","Djibouti","2024","Djibouti","2","No diferenciado","89.92272"
+"DMA","Dominica","2024","Dominica","1","Diferenciado","50.35263"
+"DMA","Dominica","2024","Dominica","2","No diferenciado","49.64737"
+"DNK","Dinamarca","2024","Denmark","1","Diferenciado","70.82080"
+"DNK","Dinamarca","2024","Denmark","2","No diferenciado","29.17920"
+"DOM","Rep. Dominicana","2024","Dominican Rep.","1","Diferenciado","65.84036"
+"DOM","Rep. Dominicana","2024","Dominican Rep.","2","No diferenciado","34.15964"
+"DZA","Argelia","2024","Algeria","1","Diferenciado","0.61397"
+"DZA","Argelia","2024","Algeria","2","No diferenciado","99.38603"
+"ECU","Ecuador","2024","Ecuador","1","Diferenciado","4.21126"
+"ECU","Ecuador","2024","Ecuador","2","No diferenciado","95.78874"
+"EGY","Egipto","2024","Egypt","1","Diferenciado","34.51049"
+"EGY","Egipto","2024","Egypt","2","No diferenciado","65.48951"
+"ERI","Eritrea","2024","Eritrea","1","Diferenciado","3.55344"
+"ERI","Eritrea","2024","Eritrea","2","No diferenciado","96.44656"
+"ESP","España","2024","Spain","1","Diferenciado","65.28814"
+"ESP","España","2024","Spain","2","No diferenciado","34.71186"
+"EST","Estonia","2024","Estonia","1","Diferenciado","65.02267"
+"EST","Estonia","2024","Estonia","2","No diferenciado","34.97733"
+"ETH","Etiopía","2024","Ethiopia","1","Diferenciado","18.88263"
+"ETH","Etiopía","2024","Ethiopia","2","No diferenciado","81.11737"
+"FIN","Finlandia","2024","Finland","1","Diferenciado","51.54422"
+"FIN","Finlandia","2024","Finland","2","No diferenciado","48.45578"
+"FJI","Fiji","2024","Fiji","1","Diferenciado","26.39572"
+"FJI","Fiji","2024","Fiji","2","No diferenciado","73.60428"
+"FLK","Islas Malvinas","2024","Falkland Isds (Malvinas)","1","Diferenciado","1.73405"
+"FLK","Islas Malvinas","2024","Falkland Isds (Malvinas)","2","No diferenciado","98.26595"
+"FRA","Francia","2024","France","1","Diferenciado","74.09912"
+"FRA","Francia","2024","France","2","No diferenciado","25.90088"
+"FSM","Micronesia","2024","FS Micronesia","1","Diferenciado","1.91833"
+"FSM","Micronesia","2024","FS Micronesia","2","No diferenciado","98.08167"
+"GAB","Gabón","2024","Gabon","1","Diferenciado","0.18473"
+"GAB","Gabón","2024","Gabon","2","No diferenciado","99.81527"
+"GBR","Reino Unido","2024","United Kingdom","1","Diferenciado","71.69374"
+"GBR","Reino Unido","2024","United Kingdom","2","No diferenciado","28.30626"
+"GEO","Georgia","2024","Georgia","1","Diferenciado","61.29556"
+"GEO","Georgia","2024","Georgia","2","No diferenciado","38.70444"
+"GHA","Ghana","2024","Ghana","1","Diferenciado","3.12903"
+"GHA","Ghana","2024","Ghana","2","No diferenciado","96.87097"
+"GIB","Gibraltar","2024","Gibraltar","1","Diferenciado","41.39236"
+"GIB","Gibraltar","2024","Gibraltar","2","No diferenciado","58.60764"
+"GIN","Guinea","2024","Guinea","1","Diferenciado","0.14501"
+"GIN","Guinea","2024","Guinea","2","No diferenciado","99.85499"
+"GMB","Gambia","2024","Gambia","1","Diferenciado","7.09710"
+"GMB","Gambia","2024","Gambia","2","No diferenciado","92.90290"
+"GNB","Guinea-Bissau","2024","Guinea-Bissau","1","Diferenciado","1.22023"
+"GNB","Guinea-Bissau","2024","Guinea-Bissau","2","No diferenciado","98.77977"
+"GNQ","Guinea Ecuatorial","2024","Equatorial Guinea","1","Diferenciado","0.06034"
+"GNQ","Guinea Ecuatorial","2024","Equatorial Guinea","2","No diferenciado","99.93966"
+"GRC","Grecia","2024","Greece","1","Diferenciado","38.20438"
+"GRC","Grecia","2024","Greece","2","No diferenciado","61.79562"
+"GRD","Granada","2024","Grenada","1","Diferenciado","45.22417"
+"GRD","Granada","2024","Grenada","2","No diferenciado","54.77583"
+"GRL","Groenlandia","2024","Greenland","1","Diferenciado","6.19897"
+"GRL","Groenlandia","2024","Greenland","2","No diferenciado","93.80103"
+"GTM","Guatemala","2024","Guatemala","1","Diferenciado","44.50984"
+"GTM","Guatemala","2024","Guatemala","2","No diferenciado","55.49016"
+"GUM","Guam","2024","Guam","1","Diferenciado","45.87477"
+"GUM","Guam","2024","Guam","2","No diferenciado","54.12523"
+"GUY","Guyana","2024","Guyana","1","Diferenciado","4.98762"
+"GUY","Guyana","2024","Guyana","2","No diferenciado","95.01238"
+"HKG","Hong Kong","2024","China, Hong Kong SAR","1","Diferenciado","62.77928"
+"HKG","Hong Kong","2024","China, Hong Kong SAR","2","No diferenciado","37.22072"
+"HND","Honduras","2024","Honduras","1","Diferenciado","59.05633"
+"HND","Honduras","2024","Honduras","2","No diferenciado","40.94367"
+"HRV","Croacia","2024","Croatia","1","Diferenciado","64.68443"
+"HRV","Croacia","2024","Croatia","2","No diferenciado","35.31557"
+"HTI","Haití","2024","Haiti","1","Diferenciado","88.69389"
+"HTI","Haití","2024","Haiti","2","No diferenciado","11.30611"
+"HUN","Hungría","2024","Hungary","1","Diferenciado","83.93052"
+"HUN","Hungría","2024","Hungary","2","No diferenciado","16.06948"
+"IDN","Indonesia","2024","Indonesia","1","Diferenciado","32.83153"
+"IDN","Indonesia","2024","Indonesia","2","No diferenciado","67.16847"
+"IND","India","2024","India","1","Diferenciado","55.53118"
+"IND","India","2024","India","2","No diferenciado","44.46882"
+"IOT","Territorio Británico del Océano Índico","2024","Br. Indian Ocean Terr.","1","Diferenciado","13.56065"
+"IOT","Territorio Británico del Océano Índico","2024","Br. Indian Ocean Terr.","2","No diferenciado","86.43935"
+"IRL","Irlanda","2024","Ireland","1","Diferenciado","82.40113"
+"IRL","Irlanda","2024","Ireland","2","No diferenciado","17.59887"
+"IRN","Irán","2024","Iran","1","Diferenciado","11.79545"
+"IRN","Irán","2024","Iran","2","No diferenciado","88.20455"
+"IRQ","Iraq","2024","Iraq","1","Diferenciado","0.18000"
+"IRQ","Iraq","2024","Iraq","2","No diferenciado","99.82000"
+"ISL","Islandia","2024","Iceland","1","Diferenciado","22.69320"
+"ISL","Islandia","2024","Iceland","2","No diferenciado","77.30680"
+"ISR","Israel","2024","Israel","1","Diferenciado","68.79376"
+"ISR","Israel","2024","Israel","2","No diferenciado","31.20624"
+"ITA","Italia","2024","Italy","1","Diferenciado","78.51606"
+"ITA","Italia","2024","Italy","2","No diferenciado","21.48394"
+"JAM","Jamaica","2024","Jamaica","1","Diferenciado","28.91129"
+"JAM","Jamaica","2024","Jamaica","2","No diferenciado","71.08871"
+"JOR","Jordania","2024","Jordan","1","Diferenciado","53.15893"
+"JOR","Jordania","2024","Jordan","2","No diferenciado","46.84107"
+"JPN","Japón","2024","Japan","1","Diferenciado","80.32555"
+"JPN","Japón","2024","Japan","2","No diferenciado","19.67445"
+"KAZ","Kazajstán","2024","Kazakhstan","1","Diferenciado","7.91879"
+"KAZ","Kazajstán","2024","Kazakhstan","2","No diferenciado","92.08121"
+"KEN","Kenia","2024","Kenya","1","Diferenciado","30.62805"
+"KEN","Kenia","2024","Kenya","2","No diferenciado","69.37195"
+"KGZ","Kirguistán","2024","Kyrgyzstan","1","Diferenciado","13.81399"
+"KGZ","Kirguistán","2024","Kyrgyzstan","2","No diferenciado","86.18601"
+"KHM","Camboya","2024","Cambodia","1","Diferenciado","80.45913"
+"KHM","Camboya","2024","Cambodia","2","No diferenciado","19.54087"
+"KIR","Kiribati","2024","Kiribati","1","Diferenciado","9.03967"
+"KIR","Kiribati","2024","Kiribati","2","No diferenciado","90.96033"
+"KNA","Saint Kitts y Nevis","2024","Saint Kitts and Nevis","1","Diferenciado","86.23779"
+"KNA","Saint Kitts y Nevis","2024","Saint Kitts and Nevis","2","No diferenciado","13.76221"
+"KOR","Corea del Sur","2024","Rep. of Korea","1","Diferenciado","75.58597"
+"KOR","Corea del Sur","2024","Rep. of Korea","2","No diferenciado","24.41403"
+"KWT","Kuwait","2024","Kuwait","1","Diferenciado","5.84306"
+"KWT","Kuwait","2024","Kuwait","2","No diferenciado","94.15694"
+"LAO","Laos","2024","Lao People's Dem. Rep.","1","Diferenciado","21.42963"
+"LAO","Laos","2024","Lao People's Dem. Rep.","2","No diferenciado","78.57037"
+"LBN","Líbano","2024","Lebanon","1","Diferenciado","57.16433"
+"LBN","Líbano","2024","Lebanon","2","No diferenciado","42.83567"
+"LBR","Liberia","2024","Liberia","1","Diferenciado","19.35447"
+"LBR","Liberia","2024","Liberia","2","No diferenciado","80.64553"
+"LBY","Libia","2024","Libya","1","Diferenciado","0.05289"
+"LBY","Libia","2024","Libya","2","No diferenciado","99.94711"
+"LCA","Santa Lucía","2024","Saint Lucia","1","Diferenciado","28.11926"
+"LCA","Santa Lucía","2024","Saint Lucia","2","No diferenciado","71.88074"
+"LKA","Sri Lanka","2024","Sri Lanka","1","Diferenciado","69.46789"
+"LKA","Sri Lanka","2024","Sri Lanka","2","No diferenciado","30.53211"
+"LSO","Lesotho","2024","Lesotho","1","Diferenciado","49.73710"
+"LSO","Lesotho","2024","Lesotho","2","No diferenciado","50.26290"
+"LTU","Lituania","2024","Lithuania","1","Diferenciado","58.14696"
+"LTU","Lituania","2024","Lithuania","2","No diferenciado","41.85304"
+"LUX","Luxemburgo","2024","Luxembourg","1","Diferenciado","57.41600"
+"LUX","Luxemburgo","2024","Luxembourg","2","No diferenciado","42.58400"
+"LVA","Letonia","2024","Latvia","1","Diferenciado","54.01810"
+"LVA","Letonia","2024","Latvia","2","No diferenciado","45.98190"
+"MAC","Macao","2024","China, Macao SAR","1","Diferenciado","91.03486"
+"MAC","Macao","2024","China, Macao SAR","2","No diferenciado","8.96514"
+"MAR","Marruecos","2024","Morocco","1","Diferenciado","61.67813"
+"MAR","Marruecos","2024","Morocco","2","No diferenciado","38.32187"
+"MDA","Moldavia","2024","Rep. of Moldova","1","Diferenciado","57.31925"
+"MDA","Moldavia","2024","Rep. of Moldova","2","No diferenciado","42.68075"
+"MDG","Madagascar","2024","Madagascar","1","Diferenciado","33.64040"
+"MDG","Madagascar","2024","Madagascar","2","No diferenciado","66.35960"
+"MDV","Maldivas","2024","Maldives","1","Diferenciado","33.38357"
+"MDV","Maldivas","2024","Maldives","2","No diferenciado","66.61643"
+"MEX","México","2024","Mexico","1","Diferenciado","84.08327"
+"MEX","México","2024","Mexico","2","No diferenciado","15.91673"
+"MHL","Islas Marshall","2024","Marshall Isds","1","Diferenciado","80.60411"
+"MHL","Islas Marshall","2024","Marshall Isds","2","No diferenciado","19.39589"
+"MKD","Macedonia del Norte","2024","North Macedonia","1","Diferenciado","75.64641"
+"MKD","Macedonia del Norte","2024","North Macedonia","2","No diferenciado","24.35359"
+"MLI","Malí","2024","Mali","1","Diferenciado","4.70620"
+"MLI","Malí","2024","Mali","2","No diferenciado","95.29380"
+"MLT","Malta","2024","Malta","1","Diferenciado","63.49136"
+"MLT","Malta","2024","Malta","2","No diferenciado","36.50864"
+"MMR","Myanmar","2024","Myanmar","1","Diferenciado","43.08229"
+"MMR","Myanmar","2024","Myanmar","2","No diferenciado","56.91771"
+"MNE","Montenegro","2024","Montenegro","1","Diferenciado","28.43763"
+"MNE","Montenegro","2024","Montenegro","2","No diferenciado","71.56237"
+"MNG","Mongolia","2024","Mongolia","1","Diferenciado","0.78634"
+"MNG","Mongolia","2024","Mongolia","2","No diferenciado","99.21366"
+"MNP","Islas Marianas","2024","N. Mariana Isds","1","Diferenciado","41.19581"
+"MNP","Islas Marianas","2024","N. Mariana Isds","2","No diferenciado","58.80419"
+"MOZ","Mozambique","2024","Mozambique","1","Diferenciado","1.96582"
+"MOZ","Mozambique","2024","Mozambique","2","No diferenciado","98.03418"
+"MRT","Mauritania","2024","Mauritania","1","Diferenciado","1.50660"
+"MRT","Mauritania","2024","Mauritania","2","No diferenciado","98.49340"
+"MSR","Montserrat","2024","Montserrat","1","Diferenciado","81.92873"
+"MSR","Montserrat","2024","Montserrat","2","No diferenciado","18.07127"
+"MUS","Mauricio","2024","Mauritius","1","Diferenciado","42.18071"
+"MUS","Mauricio","2024","Mauritius","2","No diferenciado","57.81929"
+"MWI","Malawi","2024","Malawi","1","Diferenciado","6.54276"
+"MWI","Malawi","2024","Malawi","2","No diferenciado","93.45724"
+"MYS","Malasia","2024","Malaysia","1","Diferenciado","59.46781"
+"MYS","Malasia","2024","Malaysia","2","No diferenciado","40.53219"
+"NAM","Namibia","2024","Namibia","1","Diferenciado","12.36532"
+"NAM","Namibia","2024","Namibia","2","No diferenciado","87.63468"
+"NCL","Nueva Caledonia","2024","New Caledonia","1","Diferenciado","2.17992"
+"NCL","Nueva Caledonia","2024","New Caledonia","2","No diferenciado","97.82008"
+"NER","Níger","2024","Niger","1","Diferenciado","5.46188"
+"NER","Níger","2024","Niger","2","No diferenciado","94.53812"
+"NFK","Isla Norfolk","2024","Norfolk Isds","1","Diferenciado","21.83623"
+"NFK","Isla Norfolk","2024","Norfolk Isds","2","No diferenciado","78.16377"
+"NGA","Nigeria","2024","Nigeria","1","Diferenciado","1.85690"
+"NGA","Nigeria","2024","Nigeria","2","No diferenciado","98.14310"
+"NIC","Nicaragua","2024","Nicaragua","1","Diferenciado","52.97527"
+"NIC","Nicaragua","2024","Nicaragua","2","No diferenciado","47.02473"
+"NIU","Niue","2024","Niue","1","Diferenciado","69.73383"
+"NIU","Niue","2024","Niue","2","No diferenciado","30.26617"
+"NLD","Países Bajos","2024","Netherlands","1","Diferenciado","56.44560"
+"NLD","Países Bajos","2024","Netherlands","2","No diferenciado","43.55440"
+"NOR","Noruega","2024","Norway","1","Diferenciado","12.10652"
+"NOR","Noruega","2024","Norway","2","No diferenciado","87.89348"
+"NPL","Nepal","2024","Nepal","1","Diferenciado","47.44232"
+"NPL","Nepal","2024","Nepal","2","No diferenciado","52.55768"
+"NRU","Nauru","2024","Nauru","1","Diferenciado","7.74737"
+"NRU","Nauru","2024","Nauru","2","No diferenciado","92.25263"
+"NZL","Nueva Zelanda","2024","New Zealand","1","Diferenciado","39.59628"
+"NZL","Nueva Zelanda","2024","New Zealand","2","No diferenciado","60.40372"
+"OMN","Omán","2024","Oman","1","Diferenciado","2.90976"
+"OMN","Omán","2024","Oman","2","No diferenciado","97.09024"
+"PAK","Pakistán","2024","Pakistan","1","Diferenciado","59.10186"
+"PAK","Pakistán","2024","Pakistan","2","No diferenciado","40.89814"
+"PAN","Panamá","2024","Panama","1","Diferenciado","51.10128"
+"PAN","Panamá","2024","Panama","2","No diferenciado","48.89872"
+"PCN","Pitcairn","2024","Pitcairn","1","Diferenciado","77.44366"
+"PCN","Pitcairn","2024","Pitcairn","2","No diferenciado","22.55634"
+"PER","Perú","2024","Peru","1","Diferenciado","14.04365"
+"PER","Perú","2024","Peru","2","No diferenciado","85.95635"
+"PHL","Filipinas","2024","Philippines","1","Diferenciado","77.04694"
+"PHL","Filipinas","2024","Philippines","2","No diferenciado","22.95306"
+"PLW","Palau","2024","Palau","1","Diferenciado","95.37579"
+"PLW","Palau","2024","Palau","2","No diferenciado","4.62421"
+"PNG","Papúa Nueva Guinea","2024","Papua New Guinea","1","Diferenciado","0.88964"
+"PNG","Papúa Nueva Guinea","2024","Papua New Guinea","2","No diferenciado","99.11036"
+"POL","Polonia","2024","Poland","1","Diferenciado","78.37887"
+"POL","Polonia","2024","Poland","2","No diferenciado","21.62113"
+"PRK","Corea del Norte","2024","Dem. People's Rep. of Korea","1","Diferenciado","65.71114"
+"PRK","Corea del Norte","2024","Dem. People's Rep. of Korea","2","No diferenciado","34.28886"
+"PRT","Portugal","2024","Portugal","1","Diferenciado","73.12535"
+"PRT","Portugal","2024","Portugal","2","No diferenciado","26.87465"
+"PRY","Paraguay","2024","Paraguay","1","Diferenciado","28.00022"
+"PRY","Paraguay","2024","Paraguay","2","No diferenciado","71.99978"
+"PSE","Palestina","2024","State of Palestine","1","Diferenciado","12.27392"
+"PSE","Palestina","2024","State of Palestine","2","No diferenciado","87.72608"
+"PYF","Polinesia Francesa","2024","French Polynesia","1","Diferenciado","26.94300"
+"PYF","Polinesia Francesa","2024","French Polynesia","2","No diferenciado","73.05700"
+"QAT","Qatar","2024","Qatar","1","Diferenciado","1.65382"
+"QAT","Qatar","2024","Qatar","2","No diferenciado","98.34618"
+"ROU","Rumania","2024","Romania","1","Diferenciado","77.20436"
+"ROU","Rumania","2024","Romania","2","No diferenciado","22.79564"
+"RUS","Rusia","2024","Russian Federation","1","Diferenciado","5.73814"
+"RUS","Rusia","2024","Russian Federation","2","No diferenciado","94.26186"
+"RWA","Ruanda","2024","Rwanda","1","Diferenciado","18.14193"
+"RWA","Ruanda","2024","Rwanda","2","No diferenciado","81.85807"
+"SAU","Arabia Saudita","2024","Saudi Arabia","1","Diferenciado","9.85211"
+"SAU","Arabia Saudita","2024","Saudi Arabia","2","No diferenciado","90.14789"
+"SDN","Sudán","2024","Sudan","1","Diferenciado","0.30887"
+"SDN","Sudán","2024","Sudan","2","No diferenciado","99.69113"
+"SEN","Senegal","2024","Senegal","1","Diferenciado","12.94843"
+"SEN","Senegal","2024","Senegal","2","No diferenciado","87.05157"
+"SGP","Singapur","2024","Singapore","1","Diferenciado","67.53208"
+"SGP","Singapur","2024","Singapore","2","No diferenciado","32.46792"
+"SHN","Santa Elena","2024","Saint Helena","1","Diferenciado","12.52312"
+"SHN","Santa Elena","2024","Saint Helena","2","No diferenciado","87.47688"
+"SLB","Islas Salomón","2024","Solomon Isds","1","Diferenciado","1.46060"
+"SLB","Islas Salomón","2024","Solomon Isds","2","No diferenciado","98.53940"
+"SLE","Sierra Leona","2024","Sierra Leone","1","Diferenciado","5.48132"
+"SLE","Sierra Leona","2024","Sierra Leone","2","No diferenciado","94.51868"
+"SLV","El Salvador","2024","El Salvador","1","Diferenciado","69.03164"
+"SLV","El Salvador","2024","El Salvador","2","No diferenciado","30.96836"
+"SMR","San Marino","2024","San Marino","1","Diferenciado","76.79186"
+"SMR","San Marino","2024","San Marino","2","No diferenciado","23.20814"
+"SOM","Somalia","2024","Somalia","1","Diferenciado","8.81526"
+"SOM","Somalia","2024","Somalia","2","No diferenciado","91.18474"
+"SPM","San Pedro y Miquelón","2024","Saint Pierre and Miquelon","1","Diferenciado","13.70342"
+"SPM","San Pedro y Miquelón","2024","Saint Pierre and Miquelon","2","No diferenciado","86.29658"
+"SRB","Serbia","2024","Serbia","1","Diferenciado","62.85135"
+"SRB","Serbia","2024","Serbia","2","No diferenciado","37.14865"
+"SSD","Sudán del Sur","2024","South Sudan","1","Diferenciado","1.08862"
+"SSD","Sudán del Sur","2024","South Sudan","2","No diferenciado","98.91138"
+"STP","Santo Tomé y Príncipe","2024","Sao Tome and Principe","1","Diferenciado","26.10961"
+"STP","Santo Tomé y Príncipe","2024","Sao Tome and Principe","2","No diferenciado","73.89039"
+"SUR","Suriname","2024","Suriname","1","Diferenciado","7.69362"
+"SUR","Suriname","2024","Suriname","2","No diferenciado","92.30638"
+"SVK","Eslovaquia","2024","Slovakia","1","Diferenciado","83.51517"
+"SVK","Eslovaquia","2024","Slovakia","2","No diferenciado","16.48483"
+"SVN","Eslovenia","2024","Slovenia","1","Diferenciado","81.14257"
+"SVN","Eslovenia","2024","Slovenia","2","No diferenciado","18.85743"
+"SWE","Suecia","2024","Sweden","1","Diferenciado","66.34439"
+"SWE","Suecia","2024","Sweden","2","No diferenciado","33.65561"
+"SWZ","Eswatini","2024","Eswatini","1","Diferenciado","21.10201"
+"SWZ","Eswatini","2024","Eswatini","2","No diferenciado","78.89799"
+"SXM","San Martín (parte holandesa)","2024","Saint Maarten","1","Diferenciado","63.94184"
+"SXM","San Martín (parte holandesa)","2024","Saint Maarten","2","No diferenciado","36.05816"
+"SYC","Seychelles","2024","Seychelles","1","Diferenciado","7.86675"
+"SYC","Seychelles","2024","Seychelles","2","No diferenciado","92.13325"
+"SYR","Siria","2024","Syria","1","Diferenciado","20.40878"
+"SYR","Siria","2024","Syria","2","No diferenciado","79.59122"
+"TCA","Islas Turcas y Caicos","2024","Turks and Caicos Isds","1","Diferenciado","27.13302"
+"TCA","Islas Turcas y Caicos","2024","Turks and Caicos Isds","2","No diferenciado","72.86698"
+"TCD","Chad","2024","Chad","1","Diferenciado","0.12298"
+"TCD","Chad","2024","Chad","2","No diferenciado","99.87702"
+"TGO","Togo","2024","Togo","1","Diferenciado","17.88290"
+"TGO","Togo","2024","Togo","2","No diferenciado","82.11710"
+"THA","Tailandia","2024","Thailand","1","Diferenciado","69.70520"
+"THA","Tailandia","2024","Thailand","2","No diferenciado","30.29480"
+"TJK","Tayikistán","2024","Tajikistan","1","Diferenciado","4.70074"
+"TJK","Tayikistán","2024","Tajikistan","2","No diferenciado","95.29926"
+"TKL","Tokelau","2024","Tokelau","1","Diferenciado","83.60495"
+"TKL","Tokelau","2024","Tokelau","2","No diferenciado","16.39505"
+"TKM","Turkmenistán","2024","Turkmenistan","1","Diferenciado","0.57722"
+"TKM","Turkmenistán","2024","Turkmenistan","2","No diferenciado","99.42278"
+"TLS","Timor-Leste","2024","Timor-Leste","1","Diferenciado","4.50230"
+"TLS","Timor-Leste","2024","Timor-Leste","2","No diferenciado","95.49770"
+"TON","Tonga","2024","Tonga","1","Diferenciado","21.20788"
+"TON","Tonga","2024","Tonga","2","No diferenciado","78.79212"
+"TTO","Trinidad y Tobago","2024","Trinidad and Tobago","1","Diferenciado","8.11579"
+"TTO","Trinidad y Tobago","2024","Trinidad and Tobago","2","No diferenciado","91.88421"
+"TUN","Túnez","2024","Tunisia","1","Diferenciado","73.75765"
+"TUN","Túnez","2024","Tunisia","2","No diferenciado","26.24235"
+"TUR","Turquía","2024","TÃ¼rkiye","1","Diferenciado","66.28770"
+"TUR","Turquía","2024","TÃ¼rkiye","2","No diferenciado","33.71230"
+"TUV","Tuvalu","2024","Tuvalu","1","Diferenciado","25.89448"
+"TUV","Tuvalu","2024","Tuvalu","2","No diferenciado","74.10552"
+"TWN","Taiwán","2024","Other Asia, nes","1","Diferenciado","88.64114"
+"TWN","Taiwán","2024","Other Asia, nes","2","No diferenciado","11.35886"
+"TZA","Tanzanía","2024","United Rep. of Tanzania","1","Diferenciado","9.69746"
+"TZA","Tanzanía","2024","United Rep. of Tanzania","2","No diferenciado","90.30254"
+"UGA","Uganda","2024","Uganda","1","Diferenciado","9.76679"
+"UGA","Uganda","2024","Uganda","2","No diferenciado","90.23321"
+"UKR","Ucrania","2024","Ukraine","1","Diferenciado","25.14946"
+"UKR","Ucrania","2024","Ukraine","2","No diferenciado","74.85054"
+"URY","Uruguay","2024","Uruguay","1","Diferenciado","31.30457"
+"URY","Uruguay","2024","Uruguay","2","No diferenciado","68.69543"
+"USA","Estados Unidos","2024","USA","1","Diferenciado","59.62556"
+"USA","Estados Unidos","2024","USA","2","No diferenciado","40.37444"
+"UZB","Uzbekistán","2024","Uzbekistan","1","Diferenciado","18.14840"
+"UZB","Uzbekistán","2024","Uzbekistan","2","No diferenciado","81.85160"
+"VCT","San Vicente y las Granadinas","2024","Saint Vincent and the Grenadines","1","Diferenciado","66.27126"
+"VCT","San Vicente y las Granadinas","2024","Saint Vincent and the Grenadines","2","No diferenciado","33.72874"
+"VEN","Venezuela","2024","Venezuela","1","Diferenciado","1.49041"
+"VEN","Venezuela","2024","Venezuela","2","No diferenciado","98.50959"
+"VGB","Islas Vírgenes Británicas","2024","Br. Virgin Isds","1","Diferenciado","63.45714"
+"VGB","Islas Vírgenes Británicas","2024","Br. Virgin Isds","2","No diferenciado","36.54286"
+"VNM","Vietnam","2024","Viet Nam","1","Diferenciado","85.09304"
+"VNM","Vietnam","2024","Viet Nam","2","No diferenciado","14.90696"
+"VUT","Vanuatu","2024","Vanuatu","1","Diferenciado","39.77181"
+"VUT","Vanuatu","2024","Vanuatu","2","No diferenciado","60.22819"
+"WLF","Wallis y Futuna","2024","Wallis and Futuna Isds","1","Diferenciado","94.03472"
+"WLF","Wallis y Futuna","2024","Wallis and Futuna Isds","2","No diferenciado","5.96528"
+"WSM","Samoa","2024","Samoa","1","Diferenciado","63.09144"
+"WSM","Samoa","2024","Samoa","2","No diferenciado","36.90856"
+"YEM","Yemen","2024","Yemen","1","Diferenciado","13.10323"
+"YEM","Yemen","2024","Yemen","2","No diferenciado","86.89677"
+"ZAF","Sudáfrica","2024","South Africa","1","Diferenciado","28.30515"
+"ZAF","Sudáfrica","2024","South Africa","2","No diferenciado","71.69485"
+"ZMB","Zambia","2024","Zambia","1","Diferenciado","6.00134"
+"ZMB","Zambia","2024","Zambia","2","No diferenciado","93.99866"
+"ZWE","Zimbabwe","2024","Zimbabwe","1","Diferenciado","3.95957"
+"ZWE","Zimbabwe","2024","Zimbabwe","2","No diferenciado","96.04043"

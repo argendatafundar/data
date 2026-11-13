@@ -1,169 +1,232 @@
-year,iso3,descripcionpais,export_value_pc,geocodigoFundar,geonombreFundar
-2015,DEU,Alemania,1.84376403537301,DEU,Alemania
-2015,BOL,Bolivia,2.96504514550326,BOL,Bolivia
-2015,BRA,Brasil,9.6919574408772,BRA,Brasil
-2015,BEL,Bélgica,1.63391100992736,BEL,Bélgica
-2015,CHL,Chile,7.38589725719773,CHL,Chile
-2015,COL,Colombia,0.92768975824312,COL,Colombia
-2015,KOR,Corea del Sur,0.728677848503152,KOR,Corea del Sur
-2015,ESP,España,1.78800972602952,ESP,España
-2015,USA,Estados Unidos,21.4468243274636,USA,Estados Unidos
-2015,FRA,Francia,1.31951865446267,FRA,Francia
-2015,GRC,Grecia,0.718611098205021,GRC,Grecia
-2015,IRL,Irlanda,1.03300345366972,IRL,Irlanda
-2015,JPN,Japón,0.702349424646502,JPN,Japón
-2015,MEX,México,1.30325698090415,MEX,México
-2015,PRY,Paraguay,4.52229398008332,PRY,Paraguay
-2015,NLD,Países Bajos,1.73535287831622,NLD,Países Bajos
-2015,PER,Perú,0.833217178522201,PER,Perú
-2015,GBR,Reino Unido,2.19067973795475,GBR,Reino Unido
-2015,,Resto,31.6707708033267,,
-2015,SGP,Singapur,0.751134445322059,SGP,Singapur
-2015,URY,Uruguay,4.80803481546872,URY,Uruguay
-2016,DEU,Alemania,3.0331852939194,DEU,Alemania
-2016,BOL,Bolivia,2.52840334623997,BOL,Bolivia
-2016,BRA,Brasil,8.94003280333725,BRA,Brasil
-2016,BEL,Bélgica,1.53531601297155,BEL,Bélgica
-2016,CHL,Chile,6.75389258779386,CHL,Chile
-2016,CHN,China,1.12639769927278,CHN,China
-2016,COL,Colombia,2.09626805868652,COL,Colombia
-2016,KOR,Corea del Sur,1.73453262733761,KOR,Corea del Sur
-2016,ESP,España,4.52206735918156,ESP,España
-2016,USA,Estados Unidos,26.7474517498858,USA,Estados Unidos
-2016,FRA,Francia,2.4385311893831,FRA,Francia
-2016,ITA,Italia,2.04683837241524,ITA,Italia
-2016,JPN,Japón,1.08745309796814,JPN,Japón
-2016,MEX,México,2.13671052927211,MEX,México
-2016,PRY,Paraguay,4.88904533301379,PRY,Paraguay
-2016,NLD,Países Bajos,1.84612388876823,NLD,Países Bajos
-2016,PER,Perú,2.53364588872329,PER,Perú
-2016,GBR,Reino Unido,3.37245268605409,GBR,Reino Unido
-2016,,Resto,14.5016214434966,,
-2016,CHE,Suiza,1.70232843779723,CHE,Suiza
-2016,URY,Uruguay,4.42770159448185,URY,Uruguay
-2017,DEU,Alemania,3.33239295126298,DEU,Alemania
-2017,BOL,Bolivia,2.2170080712305,BOL,Bolivia
-2017,BRA,Brasil,9.96896739167831,BRA,Brasil
-2017,BEL,Bélgica,1.59773207368008,BEL,Bélgica
-2017,CAN,Canadá,0.987401173872058,CAN,Canadá
-2017,CHL,Chile,6.04344565165037,CHL,Chile
-2017,CHN,China,1.33419573250029,CHN,China
-2017,COL,Colombia,2.43650700814004,COL,Colombia
-2017,KOR,Corea del Sur,2.23076976006495,KOR,Corea del Sur
-2017,USA,Estados Unidos,31.1750418011298,USA,Estados Unidos
-2017,FRA,Francia,2.44201168367382,FRA,Francia
-2017,IRL,Irlanda,1.08373299571323,IRL,Irlanda
-2017,ITA,Italia,2.05462014298395,ITA,Italia
-2017,MEX,México,2.47985632796857,MEX,México
-2017,PRY,Paraguay,4.84480255416945,PRY,Paraguay
-2017,NLD,Países Bajos,2.47710399020168,NLD,Países Bajos
-2017,PER,Perú,2.73995224693974,PER,Perú
-2017,GBR,Reino Unido,3.84501586034638,GBR,Reino Unido
-2017,,Resto,10.3852584789205,,
-2017,CHE,Suiza,1.75736766415975,CHE,Suiza
-2017,URY,Uruguay,4.56681643971348,URY,Uruguay
-2018,DEU,Alemania,3.71574954503263,DEU,Alemania
-2018,BOL,Bolivia,2.13487498446899,BOL,Bolivia
-2018,BEL,Bélgica,1.40546545536935,BEL,Bélgica
-2018,CAN,Canadá,1.12773437214503,CAN,Canadá
-2018,CHL,Chile,6.65312118576555,CHL,Chile
-2018,CHN,China,1.63934426229508,CHN,China
-2018,COL,Colombia,2.64283051826082,COL,Colombia
-2018,KOR,Corea del Sur,2.25985397191993,KOR,Corea del Sur
-2018,ESP,España,4.97577161734504,ESP,España
-2018,USA,Estados Unidos,30.7170578046089,USA,Estados Unidos
-2018,FRA,Francia,2.44695701746052,FRA,Francia
-2018,IRL,Irlanda,1.29144953699305,IRL,Irlanda
-2018,ITA,Italia,2.06251872857634,ITA,Italia
-2018,MEX,México,2.60043998450553,MEX,México
-2018,PRY,Paraguay,4.78428334417459,PRY,Paraguay
-2018,NLD,Países Bajos,2.55000986676217,NLD,Países Bajos
-2018,PER,Perú,2.67133449785489,PER,Perú
-2018,GBR,Reino Unido,4.28875262200069,GBR,Reino Unido
-2018,,Resto,13.3610577169043,,
-2018,CHE,Suiza,2.0296295213524,CHE,Suiza
-2018,URY,Uruguay,4.64176344620422,URY,Uruguay
-2019,DEU,Alemania,3.41900676663844,DEU,Alemania
-2019,BOL,Bolivia,2.12865709867256,BOL,Bolivia
-2019,BRA,Brasil,10.8763041698447,BRA,Brasil
-2019,BEL,Bélgica,1.20777848530863,BEL,Bélgica
-2019,CAN,Canadá,1.04613489892028,CAN,Canadá
-2019,CHL,Chile,6.18584114144164,CHL,Chile
-2019,CHN,China,1.66331950149398,CHN,China
-2019,KOR,Corea del Sur,1.30084600474434,KOR,Corea del Sur
-2019,ESP,España,4.00470235887675,ESP,España
-2019,USA,Estados Unidos,27.4598165240331,USA,Estados Unidos
-2019,FRA,Francia,2.53591496567698,FRA,Francia
-2019,IRL,Irlanda,1.47298592791116,IRL,Irlanda
-2019,ITA,Italia,2.15174903958518,ITA,Italia
-2019,MEX,México,2.48973108385174,MEX,México
-2019,PRY,Paraguay,4.51622383788058,PRY,Paraguay
-2019,NLD,Países Bajos,2.36517455408063,NLD,Países Bajos
-2019,PER,Perú,2.43095159789234,PER,Perú
-2019,GBR,Reino Unido,3.57295303938925,GBR,Reino Unido
-2019,,Resto,12.6417880159824,,
-2019,CHE,Suiza,2.34068310159754,CHE,Suiza
-2019,URY,Uruguay,4.18943788617772,URY,Uruguay
-2020,DEU,Alemania,3.41950296562427,DEU,Alemania
-2020,BOL,Bolivia,1.7283530687302,BOL,Bolivia
-2020,BRA,Brasil,6.38831607814792,BRA,Brasil
-2020,BEL,Bélgica,2.01747486128532,BEL,Bélgica
-2020,CHL,Chile,5.34131252790238,CHL,Chile
-2020,CHN,China,1.1915644465231,CHN,China
-2020,COL,Colombia,1.54446310508302,COL,Colombia
-2020,KOR,Corea del Sur,1.35844724590234,KOR,Corea del Sur
-2020,ESP,España,2.60315908076277,ESP,España
-2020,USA,Estados Unidos,34.1833372308085,USA,Estados Unidos
-2020,FRA,Francia,1.84102553200536,FRA,Francia
-2020,IRL,Irlanda,2.67862837220179,IRL,Irlanda
-2020,ITA,Italia,1.1596760135207,ITA,Italia
-2020,MEX,México,2.21305725036672,MEX,México
-2020,PRY,Paraguay,3.30045281574863,PRY,Paraguay
-2020,NLD,Países Bajos,2.40863963944812,NLD,Países Bajos
-2020,PER,Perú,1.20431981972406,PER,Perú
-2020,GBR,Reino Unido,3.70331001934565,GBR,Reino Unido
-2020,,Resto,14.450774888922,,
-2020,CHE,Suiza,2.7402793426731,CHE,Suiza
-2020,URY,Uruguay,4.52390569527414,URY,Uruguay
-2021,DEU,Alemania,2.44061143289919,DEU,Alemania
-2021,BRA,Brasil,6.7063479364673,BRA,Brasil
-2021,BEL,Bélgica,2.18460324063703,BEL,Bélgica
-2021,CAN,Canadá,1.29924157573042,CAN,Canadá
-2021,CHL,Chile,4.76815258088259,CHL,Chile
-2021,CHN,China,1.28004096131076,CHN,China
-2021,COL,Colombia,1.45817999509318,COL,Colombia
-2021,KOR,Corea del Sur,1.43044577426478,KOR,Corea del Sur
-2021,DNK,Dinamarca,1.27684085890748,DNK,Dinamarca
-2021,ESP,España,2.46194544892103,ESP,España
-2021,USA,Estados Unidos,34.669909437102,USA,Estados Unidos
-2021,FRA,Francia,1.47418050710956,FRA,Francia
-2021,IRL,Irlanda,4.10359798180208,IRL,Irlanda
-2021,MEX,México,3.47957801316309,MEX,México
-2021,PRY,Paraguay,2.37554268403256,PRY,Paraguay
-2021,NLD,Países Bajos,2.14193520859334,NLD,Países Bajos
-2021,GBR,Reino Unido,5.19909970452388,GBR,Reino Unido
-2021,,Resto,12.6105368705132,,
-2021,SGP,Singapur,1.28750786691841,SGP,Singapur
-2021,CHE,Suiza,3.38677504346806,CHE,Suiza
-2021,URY,Uruguay,3.96492687766008,URY,Uruguay
-2022,DEU,Alemania,2.15493478670472,DEU,Alemania
-2022,BOL,Bolivia,1.26099972784179,BOL,Bolivia
-2022,BRA,Brasil,10.4187747297608,BRA,Brasil
-2022,BEL,Bélgica,1.86393484951046,BEL,Bélgica
-2022,CAN,Canadá,1.12701414524875,CAN,Canadá
-2022,CHL,Chile,5.63227935993971,CHL,Chile
-2022,CHN,China,1.0823522843844,CHN,China
-2022,COL,Colombia,1.87370463157454,COL,Colombia
-2022,KOR,Corea del Sur,1.29868317294608,KOR,Corea del Sur
-2022,ESP,España,3.14866119093643,ESP,España
-2022,USA,Estados Unidos,30.1956049937543,USA,Estados Unidos
-2022,FRA,Francia,1.76902839517373,FRA,Francia
-2022,IRL,Irlanda,2.63923684045248,IRL,Irlanda
-2022,MEX,México,2.92186267873467,MEX,México
-2022,PRY,Paraguay,3.60993447267601,PRY,Paraguay
-2022,NLD,Países Bajos,1.78717227614987,NLD,Países Bajos
-2022,PER,Perú,1.43546012184314,PER,Perú
-2022,GBR,Reino Unido,4.639250797284,GBR,Reino Unido
-2022,,Resto,13.2499180036148,,
-2022,CHE,Suiza,2.56735915812392,CHE,Suiza
-2022,URY,Uruguay,5.32383338334531,URY,Uruguay
+"geocodigoFundar","geonombreFundar","anio","descripcionpais","export_value_pc"
+"DEU","Alemania","2015","Alemania","1.81621"
+"BOL","Bolivia","2015","Bolivia","2.92074"
+"BRA","Brasil","2015","Brasil","9.54713"
+"BEL","Bélgica","2015","Bélgica","1.60950"
+"CHL","Chile","2015","Chile","7.27553"
+"COL","Colombia","2015","Colombia","0.91383"
+"KOR","Corea del Sur","2015","Corea del Sur","0.71779"
+"ESP","España","2015","España","1.76129"
+"USA","Estados Unidos","2015","Estados Unidos","21.12634"
+"FRA","Francia","2015","Francia","1.29980"
+"GRC","Grecia","2015","Grecia","0.70787"
+"IRL","Irlanda","2015","Irlanda","1.01757"
+"MEX","México","2015","México","1.28378"
+"PRY","Paraguay","2015","Paraguay","4.45472"
+"NLD","Países Bajos","2015","Países Bajos","1.70942"
+"PER","Perú","2015","Perú","0.82077"
+"GBR","Reino Unido","2015","Reino Unido","2.15794"
+"","","2015","Resto","31.88936"
+"SGP","Singapur","2015","Singapur","0.73991"
+"CHE","Suiza","2015","Suiza","1.49431"
+"URY","Uruguay","2015","Uruguay","4.73619"
+"DEU","Alemania","2016","Alemania","3.03787"
+"BOL","Bolivia","2016","Bolivia","2.53231"
+"BRA","Brasil","2016","Brasil","8.95385"
+"BEL","Bélgica","2016","Bélgica","1.53769"
+"CHL","Chile","2016","Chile","6.76433"
+"CHN","China","2016","China","1.12814"
+"COL","Colombia","2016","Colombia","2.09951"
+"KOR","Corea del Sur","2016","Corea del Sur","1.73721"
+"ESP","España","2016","España","4.52905"
+"USA","Estados Unidos","2016","Estados Unidos","26.78878"
+"FRA","Francia","2016","Francia","2.44230"
+"ITA","Italia","2016","Italia","2.05000"
+"JPN","Japón","2016","Japón","1.08913"
+"MEX","México","2016","México","2.14001"
+"PRY","Paraguay","2016","Paraguay","4.89660"
+"NLD","Países Bajos","2016","Países Bajos","1.84898"
+"PER","Perú","2016","Perú","2.53756"
+"GBR","Reino Unido","2016","Reino Unido","3.37766"
+"","","2016","Resto","14.36951"
+"CHE","Suiza","2016","Suiza","1.70496"
+"URY","Uruguay","2016","Uruguay","4.43454"
+"DEU","Alemania","2017","Alemania","3.16340"
+"BOL","Bolivia","2017","Bolivia","2.10458"
+"BRA","Brasil","2017","Brasil","9.46341"
+"BEL","Bélgica","2017","Bélgica","1.51671"
+"CHL","Chile","2017","Chile","5.73696"
+"CHN","China","2017","China","1.26653"
+"COL","Colombia","2017","Colombia","2.31294"
+"KOR","Corea del Sur","2017","Corea del Sur","2.11764"
+"ESP","España","2017","España","4.35416"
+"USA","Estados Unidos","2017","Estados Unidos","29.59404"
+"FRA","Francia","2017","Francia","2.31817"
+"IRL","Irlanda","2017","Irlanda","1.02877"
+"ITA","Italia","2017","Italia","1.95042"
+"MEX","México","2017","México","2.35409"
+"PRY","Paraguay","2017","Paraguay","4.59911"
+"NLD","Países Bajos","2017","Países Bajos","2.35148"
+"PER","Perú","2017","Perú","2.60100"
+"GBR","Reino Unido","2017","Reino Unido","3.65002"
+"","","2017","Resto","11.51311"
+"CHE","Suiza","2017","Suiza","1.66825"
+"URY","Uruguay","2017","Uruguay","4.33522"
+"DEU","Alemania","2018","Alemania","3.35038"
+"BOL","Bolivia","2018","Bolivia","1.92495"
+"BRA","Brasil","2018","Brasil","9.82510"
+"BEL","Bélgica","2018","Bélgica","1.26727"
+"CHL","Chile","2018","Chile","5.99892"
+"CHN","China","2018","China","1.47815"
+"COL","Colombia","2018","Colombia","2.38296"
+"KOR","Corea del Sur","2018","Corea del Sur","2.03764"
+"ESP","España","2018","España","4.48650"
+"USA","Estados Unidos","2018","Estados Unidos","27.69665"
+"FRA","Francia","2018","Francia","2.20635"
+"IRL","Irlanda","2018","Irlanda","1.16446"
+"ITA","Italia","2018","Italia","1.85971"
+"MEX","México","2018","México","2.34474"
+"PRY","Paraguay","2018","Paraguay","4.31384"
+"NLD","Países Bajos","2018","Países Bajos","2.29927"
+"PER","Perú","2018","Perú","2.40866"
+"GBR","Reino Unido","2018","Reino Unido","3.86704"
+"","","2018","Resto","13.07202"
+"CHE","Suiza","2018","Suiza","1.83006"
+"URY","Uruguay","2018","Uruguay","4.18534"
+"DEU","Alemania","2019","Alemania","3.32843"
+"BOL","Bolivia","2019","Bolivia","2.07226"
+"BRA","Brasil","2019","Brasil","10.58816"
+"BEL","Bélgica","2019","Bélgica","1.17578"
+"CHL","Chile","2019","Chile","6.02196"
+"CHN","China","2019","China","1.61925"
+"COL","Colombia","2019","Colombia","2.29979"
+"KOR","Corea del Sur","2019","Corea del Sur","1.26638"
+"ESP","España","2019","España","3.89861"
+"USA","Estados Unidos","2019","Estados Unidos","26.73234"
+"FRA","Francia","2019","Francia","2.46873"
+"IRL","Irlanda","2019","Irlanda","1.43396"
+"ITA","Italia","2019","Italia","2.09474"
+"MEX","México","2019","México","2.42377"
+"PRY","Paraguay","2019","Paraguay","4.39658"
+"NLD","Países Bajos","2019","Países Bajos","2.30252"
+"PER","Perú","2019","Perú","2.36655"
+"GBR","Reino Unido","2019","Reino Unido","3.47830"
+"","","2019","Resto","13.67476"
+"CHE","Suiza","2019","Suiza","2.27867"
+"URY","Uruguay","2019","Uruguay","4.07845"
+"DEU","Alemania","2020","Alemania","3.41954"
+"BOL","Bolivia","2020","Bolivia","1.72837"
+"BRA","Brasil","2020","Brasil","6.38838"
+"BEL","Bélgica","2020","Bélgica","2.01750"
+"CHL","Chile","2020","Chile","5.34137"
+"CHN","China","2020","China","1.19158"
+"COL","Colombia","2020","Colombia","1.54448"
+"KOR","Corea del Sur","2020","Corea del Sur","1.35846"
+"ESP","España","2020","España","2.60319"
+"USA","Estados Unidos","2020","Estados Unidos","34.18370"
+"FRA","Francia","2020","Francia","1.84105"
+"IRL","Irlanda","2020","Irlanda","2.67866"
+"ITA","Italia","2020","Italia","1.15969"
+"MEX","México","2020","México","2.21308"
+"PRY","Paraguay","2020","Paraguay","3.30049"
+"NLD","Países Bajos","2020","Países Bajos","2.40760"
+"PER","Perú","2020","Perú","1.20433"
+"GBR","Reino Unido","2020","Reino Unido","3.70335"
+"","","2020","Resto","14.45093"
+"CHE","Suiza","2020","Suiza","2.74031"
+"URY","Uruguay","2020","Uruguay","4.52395"
+"DEU","Alemania","2021","Alemania","2.41341"
+"BRA","Brasil","2021","Brasil","7.15252"
+"BEL","Bélgica","2021","Bélgica","2.16404"
+"CAN","Canadá","2021","Canadá","1.28384"
+"CHL","Chile","2021","Chile","4.80674"
+"CHN","China","2021","China","1.25531"
+"COL","Colombia","2021","Colombia","1.50679"
+"KOR","Corea del Sur","2021","Corea del Sur","1.47298"
+"DNK","Dinamarca","2021","Dinamarca","1.25742"
+"ESP","España","2021","España","2.46518"
+"USA","Estados Unidos","2021","Estados Unidos","34.44599"
+"FRA","Francia","2021","Francia","1.45819"
+"IRL","Irlanda","2021","Irlanda","3.99311"
+"MEX","México","2021","México","3.78495"
+"PRY","Paraguay","2021","Paraguay","2.34895"
+"NLD","Países Bajos","2021","Países Bajos","2.12705"
+"GBR","Reino Unido","2021","Reino Unido","5.13536"
+"","","2021","Resto","12.37875"
+"SGP","Singapur","2021","Singapur","1.27750"
+"CHE","Suiza","2021","Suiza","3.31579"
+"URY","Uruguay","2021","Uruguay","3.95613"
+"DEU","Alemania","2022","Alemania","2.18210"
+"BOL","Bolivia","2022","Bolivia","1.27132"
+"BRA","Brasil","2022","Brasil","10.36095"
+"BEL","Bélgica","2022","Bélgica","1.90978"
+"CAN","Canadá","2022","Canadá","1.13200"
+"CHL","Chile","2022","Chile","5.65512"
+"CHN","China","2022","China","1.07110"
+"COL","Colombia","2022","Colombia","1.89927"
+"KOR","Corea del Sur","2022","Corea del Sur","1.29722"
+"ESP","España","2022","España","3.12929"
+"USA","Estados Unidos","2022","Estados Unidos","29.73524"
+"FRA","Francia","2022","Francia","1.83977"
+"IRL","Irlanda","2022","Irlanda","2.77716"
+"MEX","México","2022","México","3.17829"
+"PRY","Paraguay","2022","Paraguay","3.61233"
+"NLD","Países Bajos","2022","Países Bajos","1.70746"
+"PER","Perú","2022","Perú","1.42043"
+"GBR","Reino Unido","2022","Reino Unido","4.52382"
+"","","2022","Resto","13.23332"
+"CHE","Suiza","2022","Suiza","2.51393"
+"URY","Uruguay","2022","Uruguay","5.55011"
+"DEU","Alemania","2023","Alemania","2.33021"
+"BOL","Bolivia","2023","Bolivia","1.35263"
+"BRA","Brasil","2023","Brasil","11.88840"
+"BEL","Bélgica","2023","Bélgica","1.74858"
+"CAN","Canadá","2023","Canadá","0.97881"
+"CHL","Chile","2023","Chile","6.73241"
+"COL","Colombia","2023","Colombia","1.86848"
+"KOR","Corea del Sur","2023","Corea del Sur","1.31082"
+"ESP","España","2023","España","3.43691"
+"USA","Estados Unidos","2023","Estados Unidos","27.31638"
+"FRA","Francia","2023","Francia","2.01603"
+"IRL","Irlanda","2023","Irlanda","2.69112"
+"ITA","Italia","2023","Italia","1.29361"
+"MEX","México","2023","México","3.08707"
+"PRY","Paraguay","2023","Paraguay","3.40371"
+"NLD","Países Bajos","2023","Países Bajos","1.76887"
+"PER","Perú","2023","Perú","1.99943"
+"GBR","Reino Unido","2023","Reino Unido","3.83594"
+"","","2023","Resto","11.46724"
+"CHE","Suiza","2023","Suiza","2.18081"
+"URY","Uruguay","2023","Uruguay","7.29252"
+"DEU","Alemania","2024","Alemania","2.40385"
+"BOL","Bolivia","2024","Bolivia","1.14936"
+"BRA","Brasil","2024","Brasil","12.50945"
+"BEL","Bélgica","2024","Bélgica","1.66793"
+"CAN","Canadá","2024","Canadá","1.06431"
+"CHL","Chile","2024","Chile","5.37469"
+"CHN","China","2024","China","1.11864"
+"COL","Colombia","2024","Colombia","1.57165"
+"ESP","España","2024","España","3.24903"
+"USA","Estados Unidos","2024","Estados Unidos","28.44335"
+"FRA","Francia","2024","Francia","1.72167"
+"IRL","Irlanda","2024","Irlanda","2.83382"
+"ITA","Italia","2024","Italia","1.60591"
+"MEX","México","2024","México","3.54612"
+"PRY","Paraguay","2024","Paraguay","3.36479"
+"NLD","Países Bajos","2024","Países Bajos","2.03411"
+"PER","Perú","2024","Perú","1.82149"
+"GBR","Reino Unido","2024","Reino Unido","4.25191"
+"","","2024","Resto","12.71026"
+"CHE","Suiza","2024","Suiza","2.18591"
+"URY","Uruguay","2024","Uruguay","5.37174"
+"DEU","Alemania","2025","Alemania","2.45748"
+"BOL","Bolivia","2025","Bolivia","1.05784"
+"BRA","Brasil","2025","Brasil","10.39428"
+"BEL","Bélgica","2025","Bélgica","1.92169"
+"CAN","Canadá","2025","Canadá","1.08971"
+"CHL","Chile","2025","Chile","5.09026"
+"CHN","China","2025","China","1.34909"
+"COL","Colombia","2025","Colombia","1.63924"
+"ESP","España","2025","España","3.78349"
+"USA","Estados Unidos","2025","Estados Unidos","30.44264"
+"FRA","Francia","2025","Francia","1.64034"
+"IRL","Irlanda","2025","Irlanda","2.76906"
+"ITA","Italia","2025","Italia","1.42162"
+"MEX","México","2025","México","3.75216"
+"PRY","Paraguay","2025","Paraguay","2.78170"
+"NLD","Países Bajos","2025","Países Bajos","1.85520"
+"PER","Perú","2025","Perú","1.64748"
+"GBR","Reino Unido","2025","Reino Unido","4.49292"
+"","","2025","Resto","13.27325"
+"CHE","Suiza","2025","Suiza","2.36461"
+"URY","Uruguay","2025","Uruguay","4.77593"

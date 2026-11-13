@@ -1,30 +1,33 @@
-geocodigoFundar,geonombreFundar,anio,tipo_informalidad,valor
-ARG,Argentina,2022,Informalidad (definición productiva),40.1
-BOL,Bolivia,2021,Informalidad (definición productiva),74.743654
-BRA,Brasil,2022,Informalidad (definición productiva),41.343411
-CHL,Chile,2022,Informalidad (definición productiva),28.879891
-COL,Colombia,2021,Informalidad (definición productiva),58.794467
-CRI,Costa Rica,2022,Informalidad (definición productiva),35.409574
-DOM,Rep. Dominicana,2022,Informalidad (definición productiva),50.47505
-ECU,Ecuador,2022,Informalidad (definición productiva),67.88397
-HND,Honduras,2019,Informalidad (definición productiva),63.915318
-MEX,México,2022,Informalidad (definición productiva),44.868594
-PAN,Panamá,2021,Informalidad (definición productiva),47.92273
-PER,Perú,2022,Informalidad (definición productiva),66.50981
-PRY,Paraguay,2021,Informalidad (definición productiva),61.642342
-SLV,El Salvador,2022,Informalidad (definición productiva),52.85781
-URY,Uruguay,2022,Informalidad (definición productiva),34.108684
-ARG,Argentina,2022,Informalidad (definición legal),36.6
-BOL,Bolivia,2021,Informalidad (definición legal),53.709129
-BRA,Brasil,2022,Informalidad (definición legal),23.577382
-CHL,Chile,2022,Informalidad (definición legal),14.787875
-COL,Colombia,2021,Informalidad (definición legal),35.882034
-CRI,Costa Rica,2022,Informalidad (definición legal),18.113858
-DOM,Rep. Dominicana,2022,Informalidad (definición legal),29.43513
-ECU,Ecuador,2022,Informalidad (definición legal),47.40249
-HND,Honduras,2019,Informalidad (definición legal),66.419529
-MEX,México,2022,Informalidad (definición legal),62.41832
-PER,Perú,2022,Informalidad (definición legal),57.736026
-PRY,Paraguay,2021,Informalidad (definición legal),61.286861
-SLV,El Salvador,2022,Informalidad (definición legal),51.70049
-URY,Uruguay,2022,Informalidad (definición legal),9.5943922
+"geocodigoFundar","geonombreFundar","anio","tipo_informalidad","valor"
+"ARG","Argentina","2024","Informalidad (definición legal)","35.94362"
+"ARG","Argentina","2024","Informalidad (definición productiva)","38.29640"
+"BOL","Bolivia","2023","Informalidad (definición legal)","53.38362"
+"BOL","Bolivia","2023","Informalidad (definición productiva)","69.99256"
+"BRA","Brasil","2023","Informalidad (definición legal)","22.79712"
+"BRA","Brasil","2023","Informalidad (definición productiva)","40.16622"
+"CHL","Chile","2022","Informalidad (definición legal)","14.78787"
+"CHL","Chile","2022","Informalidad (definición productiva)","28.87989"
+"COL","Colombia","2023","Informalidad (definición legal)","31.88854"
+"COL","Colombia","2023","Informalidad (definición productiva)","51.26510"
+"CRI","Costa Rica","2024","Informalidad (definición legal)","17.91295"
+"CRI","Costa Rica","2024","Informalidad (definición productiva)","35.31312"
+"ECU","Ecuador","2024","Informalidad (definición legal)","50.54051"
+"ECU","Ecuador","2024","Informalidad (definición productiva)","70.64796"
+"SLV","El Salvador","2023","Informalidad (definición legal)","51.78809"
+"SLV","El Salvador","2023","Informalidad (definición productiva)","54.41173"
+"GTM","Guatemala","2023","Informalidad (definición legal)","73.47974"
+"GTM","Guatemala","2023","Informalidad (definición productiva)","63.27686"
+"HND","Honduras","2019","Informalidad (definición legal)","66.41953"
+"HND","Honduras","2023","Informalidad (definición productiva)","63.64545"
+"MEX","México","2022","Informalidad (definición legal)","62.41832"
+"MEX","México","2022","Informalidad (definición productiva)","44.86859"
+"PAN","Panamá","2023","Informalidad (definición legal)","28.84871"
+"PAN","Panamá","2023","Informalidad (definición productiva)","46.88119"
+"PRY","Paraguay","2024","Informalidad (definición legal)","58.60189"
+"PRY","Paraguay","2024","Informalidad (definición productiva)","57.51387"
+"PER","Perú","2024","Informalidad (definición legal)","56.18811"
+"PER","Perú","2024","Informalidad (definición productiva)","64.50741"
+"DOM","Rep. Dominicana","2024","Informalidad (definición legal)","27.84726"
+"DOM","Rep. Dominicana","2024","Informalidad (definición productiva)","48.29801"
+"URY","Uruguay","2023","Informalidad (definición legal)","10.36318"
+"URY","Uruguay","2023","Informalidad (definición productiva)","35.19032"
