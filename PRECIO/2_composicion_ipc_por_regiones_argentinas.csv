@@ -1,85 +1,85 @@
-region,sector,valor
-GBA,Alimentos y bebidas no alcoholicas,23.4
-Pampeana,Alimentos y bebidas no alcoholicas,28.6
-NEA,Alimentos y bebidas no alcoholicas,35.3
-NOA,Alimentos y bebidas no alcoholicas,34.7
-Cuyo,Alimentos y bebidas no alcoholicas,28.4
-Patagonia,Alimentos y bebidas no alcoholicas,27.4
-GBA,Bebidas alcoholicas y tabaco,3.3
-Pampeana,Bebidas alcoholicas y tabaco,3.8
-NEA,Bebidas alcoholicas y tabaco,3.6
-NOA,Bebidas alcoholicas y tabaco,3.1
-Cuyo,Bebidas alcoholicas y tabaco,3.6
-Patagonia,Bebidas alcoholicas y tabaco,3.5
-GBA,Prendas de vestir y calzado,8.5
-Pampeana,Prendas de vestir y calzado,10.4
-NEA,Prendas de vestir y calzado,11.6
-NOA,Prendas de vestir y calzado,12.4
-Cuyo,Prendas de vestir y calzado,11.4
-Patagonia,Prendas de vestir y calzado,12.8
-GBA,Vivienda agua electricidad gas y otros combustibles,10.5
-Pampeana,Vivienda agua electricidad gas y otros combustibles,8.7
-NEA,Vivienda agua electricidad gas y otros combustibles,8.1
-NOA,Vivienda agua electricidad gas y otros combustibles,7.0
-Cuyo,Vivienda agua electricidad gas y otros combustibles,8.9
-Patagonia,Vivienda agua electricidad gas y otros combustibles,10.1
-GBA,Equipamiento y mantenimiento del hogar,6.3
-Pampeana,Equipamiento y mantenimiento del hogar,6.3
-NEA,Equipamiento y mantenimiento del hogar,7.8
-NOA,Equipamiento y mantenimiento del hogar,6.1
-Cuyo,Equipamiento y mantenimiento del hogar,6.3
-Patagonia,Equipamiento y mantenimiento del hogar,6.5
-GBA,Salud,8.8
-Pampeana,Salud,8.2
-NEA,Salud,5.3
-NOA,Salud,6.3
-Cuyo,Salud,7.4
-Patagonia,Salud,5.0
-GBA,Transporte,11.6
-Pampeana,Transporte,10.4
-NEA,Transporte,9.6
-NOA,Transporte,8.4
-Cuyo,Transporte,12.1
-Patagonia,Transporte,13.4
-GBA,Comunicaciones,2.8
-Pampeana,Comunicaciones,2.9
-NEA,Comunicaciones,2.8
-NOA,Comunicaciones,2.6
-Cuyo,Comunicaciones,2.5
-Patagonia,Comunicaciones,3.2
-GBA,Recreacion y cultura,7.5
-Pampeana,Recreacion y cultura,7.4
-NEA,Recreacion y cultura,6.2
-NOA,Recreacion y cultura,5.9
-Cuyo,Recreacion y cultura,6.7
-Patagonia,Recreacion y cultura,7.8
-GBA,Educacion,3.0
-Pampeana,Educacion,1.6
-NEA,Educacion,1.4
-NOA,Educacion,2.0
-Cuyo,Educacion,2.2
-Patagonia,Educacion,2.1
-GBA,Restaurantes y hoteles,10.8
-Pampeana,Restaurantes y hoteles,8.1
-NEA,Restaurantes y hoteles,5.0
-NOA,Restaurantes y hoteles,8.0
-Cuyo,Restaurantes y hoteles,6.8
-Patagonia,Restaurantes y hoteles,5.1
-GBA,Bienes y servicios varios,3.6
-Pampeana,Bienes y servicios varios,3.6
-NEA,Bienes y servicios varios,3.3
-NOA,Bienes y servicios varios,3.4
-Cuyo,Bienes y servicios varios,3.6
-Patagonia,Bienes y servicios varios,3.1
-Nacional,Alimentos y bebidas no alcoholicas,26.93
-Nacional,Bebidas alcoholicas y tabaco,3.5
-Nacional,Bienes y servicios varios,3.55
-Nacional,Comunicaciones,2.82
-Nacional,Educacion,2.3
-Nacional,Equipamiento y mantenimiento del hogar,6.36
-Nacional,Prendas de vestir y calzado,9.9
-Nacional,Recreacion y cultura,7.27
-Nacional,Restaurantes y hoteles,8.95
-Nacional,Salud,8.02
-Nacional,Transporte,10.99
-Nacional,Vivienda agua electricidad gas y otros combustibles,9.43
+"region","sector","valor","periodo"
+"GBA","Alimentos y bebidas no alcoholicas","23.40000","2016"
+"Pampeana","Alimentos y bebidas no alcoholicas","28.60000","2016"
+"NEA","Alimentos y bebidas no alcoholicas","35.30000","2016"
+"NOA","Alimentos y bebidas no alcoholicas","34.70000","2016"
+"Cuyo","Alimentos y bebidas no alcoholicas","28.40000","2016"
+"Patagonia","Alimentos y bebidas no alcoholicas","27.40000","2016"
+"GBA","Bebidas alcoholicas y tabaco","3.30000","2016"
+"Pampeana","Bebidas alcoholicas y tabaco","3.80000","2016"
+"NEA","Bebidas alcoholicas y tabaco","3.60000","2016"
+"NOA","Bebidas alcoholicas y tabaco","3.10000","2016"
+"Cuyo","Bebidas alcoholicas y tabaco","3.60000","2016"
+"Patagonia","Bebidas alcoholicas y tabaco","3.50000","2016"
+"GBA","Prendas de vestir y calzado","8.50000","2016"
+"Pampeana","Prendas de vestir y calzado","10.40000","2016"
+"NEA","Prendas de vestir y calzado","11.60000","2016"
+"NOA","Prendas de vestir y calzado","12.40000","2016"
+"Cuyo","Prendas de vestir y calzado","11.40000","2016"
+"Patagonia","Prendas de vestir y calzado","12.80000","2016"
+"GBA","Vivienda agua electricidad gas y otros combustibles","10.50000","2016"
+"Pampeana","Vivienda agua electricidad gas y otros combustibles","8.70000","2016"
+"NEA","Vivienda agua electricidad gas y otros combustibles","8.10000","2016"
+"NOA","Vivienda agua electricidad gas y otros combustibles","7.00000","2016"
+"Cuyo","Vivienda agua electricidad gas y otros combustibles","8.90000","2016"
+"Patagonia","Vivienda agua electricidad gas y otros combustibles","10.10000","2016"
+"GBA","Equipamiento y mantenimiento del hogar","6.30000","2016"
+"Pampeana","Equipamiento y mantenimiento del hogar","6.30000","2016"
+"NEA","Equipamiento y mantenimiento del hogar","7.80000","2016"
+"NOA","Equipamiento y mantenimiento del hogar","6.10000","2016"
+"Cuyo","Equipamiento y mantenimiento del hogar","6.30000","2016"
+"Patagonia","Equipamiento y mantenimiento del hogar","6.50000","2016"
+"GBA","Salud","8.80000","2016"
+"Pampeana","Salud","8.20000","2016"
+"NEA","Salud","5.30000","2016"
+"NOA","Salud","6.30000","2016"
+"Cuyo","Salud","7.40000","2016"
+"Patagonia","Salud","5.00000","2016"
+"GBA","Transporte","11.60000","2016"
+"Pampeana","Transporte","10.40000","2016"
+"NEA","Transporte","9.60000","2016"
+"NOA","Transporte","8.40000","2016"
+"Cuyo","Transporte","12.10000","2016"
+"Patagonia","Transporte","13.40000","2016"
+"GBA","Comunicaciones","2.80000","2016"
+"Pampeana","Comunicaciones","2.90000","2016"
+"NEA","Comunicaciones","2.80000","2016"
+"NOA","Comunicaciones","2.60000","2016"
+"Cuyo","Comunicaciones","2.50000","2016"
+"Patagonia","Comunicaciones","3.20000","2016"
+"GBA","Recreacion y cultura","7.50000","2016"
+"Pampeana","Recreacion y cultura","7.40000","2016"
+"NEA","Recreacion y cultura","6.20000","2016"
+"NOA","Recreacion y cultura","5.90000","2016"
+"Cuyo","Recreacion y cultura","6.70000","2016"
+"Patagonia","Recreacion y cultura","7.80000","2016"
+"GBA","Educacion","3.00000","2016"
+"Pampeana","Educacion","1.60000","2016"
+"NEA","Educacion","1.40000","2016"
+"NOA","Educacion","2.00000","2016"
+"Cuyo","Educacion","2.20000","2016"
+"Patagonia","Educacion","2.10000","2016"
+"GBA","Restaurantes y hoteles","10.80000","2016"
+"Pampeana","Restaurantes y hoteles","8.10000","2016"
+"NEA","Restaurantes y hoteles","5.00000","2016"
+"NOA","Restaurantes y hoteles","8.00000","2016"
+"Cuyo","Restaurantes y hoteles","6.80000","2016"
+"Patagonia","Restaurantes y hoteles","5.10000","2016"
+"GBA","Bienes y servicios varios","3.60000","2016"
+"Pampeana","Bienes y servicios varios","3.60000","2016"
+"NEA","Bienes y servicios varios","3.30000","2016"
+"NOA","Bienes y servicios varios","3.40000","2016"
+"Cuyo","Bienes y servicios varios","3.60000","2016"
+"Patagonia","Bienes y servicios varios","3.10000","2016"
+"Nacional","Alimentos y bebidas no alcoholicas","26.93000","2016"
+"Nacional","Bebidas alcoholicas y tabaco","3.50000","2016"
+"Nacional","Bienes y servicios varios","3.55000","2016"
+"Nacional","Comunicaciones","2.82000","2016"
+"Nacional","Educacion","2.30000","2016"
+"Nacional","Equipamiento y mantenimiento del hogar","6.36000","2016"
+"Nacional","Prendas de vestir y calzado","9.90000","2016"
+"Nacional","Recreacion y cultura","7.27000","2016"
+"Nacional","Restaurantes y hoteles","8.95000","2016"
+"Nacional","Salud","8.02000","2016"
+"Nacional","Transporte","10.99000","2016"
+"Nacional","Vivienda agua electricidad gas y otros combustibles","9.43000","2016"
